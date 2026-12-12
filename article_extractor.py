@@ -113,6 +113,8 @@ def extract_article(html: bytes, source_url: str) -> dict:
         sections.append(current)
 
     record["sections"] = sections
+    for section in sections:
+        section["text"] = BeautifulSoup(section["content_html"], "html.parser").get_text("\n", strip=True)
     record["screenshots"] = screenshots
     return record
 
