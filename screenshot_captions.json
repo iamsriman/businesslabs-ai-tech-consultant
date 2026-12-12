@@ -1,0 +1,22 @@
+[
+  {
+    "article_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+    "section": "Member Listings / Profile Page / Contact Page / Review Page",
+    "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+    "image_sha256": "ce5c2c6f87a9787d051ac05c1ce2e290d8b7428461a9ca6d60ef544c44988406",
+    "provider": "mock",
+    "model_id": "mock",
+    "caption": "[MOCK] No image description was generated.",
+    "is_mock": true
+  },
+  {
+    "article_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+    "section": "Member Listings / Profile Page / Contact Page / Review Page",
+    "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+    "image_sha256": "ce5c2c6f87a9787d051ac05c1ce2e290d8b7428461a9ca6d60ef544c44988406",
+    "provider": "gemini",
+    "model_id": "gemini-3.1-flash-lite-preview",
+    "caption": "This UI contains the following labels and controls:\n\n**Navigation Tabs**\n*   Sign Ups & Upgrades\n*   Profile Page\n*   Member's Dashboard\n*   Search Visibility\n*   Post Publishing\n\n**Main Section Header**\n*   Set Visibility Rules\n\n**Controls and Labels**\n*   **Are These Members Searchable on the Website?**\n    *   Radio buttons: Yes, No.\n*   **Can Unregistered Visitors View These Members in Search Results?**\n    *   Radio buttons: Yes, No.\n*   **Hide Member Profile from Search Engines?**\n    *   Toggle switch (labeled OFF).\n*   **Members-Only Access (Red-outlined box)**\n    *   Dropdown menu: \"Select Members Only Restrictions\"\n    *   Checkbox: \"Protect Profile Pages\"\n    *   Checkbox: \"Protect Contact Page\"\n    *   Checkbox: \"Protect Write a Review Page\"\n*   **Add \"NOFOLLOW\" to Member Profile Links?**\n    *   Toggle switch (labeled ON).",
+    "is_mock": false
+  }
+]
