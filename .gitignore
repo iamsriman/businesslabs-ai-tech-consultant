@@ -2,3 +2,6 @@
 .venv/
 __pycache__/
 knowledge_index.sqlite3
+crawl_state.sqlite3
+
+/.venv312/
