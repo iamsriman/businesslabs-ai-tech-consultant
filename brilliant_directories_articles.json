@@ -1,0 +1,299 @@
+[
+  {
+    "title": "Members-Only Content",
+    "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+    "category": "Add-On Documentation",
+    "folder": "Members-Only Content",
+    "sections": [
+      {
+        "heading": null,
+        "content_html": "<p>Distributing information online has never been easier. But with technology comes new challenges, such as protecting premium content or confidential information.</p>\n<p>This add-on provides full control over who can access the website's content by requiring designated members to log in before they can view premium and protected content.</p>\n<pre data-identifyelement=\"486\" dir=\"ltr\"><strong data-identifyelement=\"487\" dir=\"ltr\"><span data-identifyelement=\"488\" dir=\"ltr\" style=\"font-size: 24px; color: rgb(226, 80, 65);\">How To Get This Add-On</span><br data-identifyelement=\"489\"/><ol data-identifyelement=\"490\"><li data-identifyelement=\"491\" dir=\"ltr\">Websites with the VIP Add-Ons Club automatically have this add-on available: <a data-identifyelement=\"492\" href=\"https://www.brilliantdirectories.com/vip-add-ons-club\" rel=\"noopener noreferrer\" target=\"_blank\"></a><br data-identifyelement=\"471\"/><a data-identifyelement=\"494\" dir=\"ltr\" href=\"https://www.brilliantdirectories.com/vip-add-ons-club\" rel=\"noopener noreferrer\" target=\"_blank\">Join The VIP Add-Ons Club</a></li><li data-identifyelement=\"495\" dir=\"ltr\">Purchase Individually: <a data-identifyelement=\"496\" dir=\"ltr\" href=\"https://www.brilliantdirectories.com/members-only-content-add-on\" rel=\"noopener noreferrer\" target=\"_blank\">Members-Only Content Add-On</a></li></ol></strong></pre>"
+      },
+      {
+        "heading": "Enabling the Add-On",
+        "content_html": "<p>Some websites find it beneficial to show the content of the directory only to other members of the directory. Once the add-on is active, there are three areas the admin can protect and set as members only:</p>\n<ul><li><strong>Web Pages</strong> / Protect Page</li><li><strong>Member Posts</strong> / Protect This Post Type?</li><li><strong>Member Listings</strong> / Members-Only Access (set per membership plan)</li></ul>\n<p>Each area is explained below.</p>"
+      },
+      {
+        "heading": "Web Pages / Protect Page",
+        "content_html": "<p>A login is required to view the protected page.</p>\n<ol><li>Go to <strong>My Content » Web Page Builder</strong> and click <strong>Edit</strong> on the page that should only be available to members.</li><li>In the <strong>Page Details</strong> tab on the right, set <strong>Protect Page</strong> to <strong>Only Allow Members</strong>.</li><li>To allow only some membership plans, select them in <strong>Limit to Specific Membership Plans</strong>. Leaving all plans unchecked allows all members.</li><li>Click <strong>Save Changes</strong>.</li></ol>\n<p>Pages that are already members only show a <strong>Members Only</strong> badge in the Web Page Builder list:</p>\n<p><strong><em>Important Note:</em></strong> When a page is protected, <strong>Search Engine Indexing</strong> under <strong>Advanced Options</strong> on the <strong>Page Options</strong> tab switches to <strong>NoIndex, NoFollow</strong> and is locked, marked (Auto-Applied to Protected Pages). Search engines then only index publicly available pages, and the protected page is left out of the sitemap.</p>"
+      },
+      {
+        "heading": "Member Posts / Protect This Post Type?",
+        "content_html": "<p>A login is required to view the protected posts.</p>\n<p>Go to <strong>My Content » Edit Post Settings</strong> and click <strong>Edit</strong> on the post type that should only be available to members:</p>\n<p>On the <strong>General Settings</strong> tab, open <strong>Protect This Post Type?</strong> and check the options that fit the website, then click <strong>Save Changes</strong>:</p>\n<ul><li><strong>No options checked</strong> - This is the default. The complete content is shown to everyone.</li><li><strong>Protect Search Results</strong> - Visitors who do not have access cannot see the post type's search results. The detail page of each post stays public.</li><li><strong>Protect Detail Pages</strong> - The search results and the posts on members' profiles stay visible, but opening a post shows the members-only message instead of the post unless the visitor has access.</li><li>Checking both options protects both the search results and the detail pages.</li></ul>\n<p>Which members can view a protected post type is set per membership plan: as the note under the setting says, go to the <strong>Membership Plans</strong> page to set which members <strong>Can View</strong> these posts. The member who published a post can always view their own post while their account is active.</p>\n<p>A visitor without access who opens a protected post sees this message instead of the post:</p>\n<div class=\"bd-api-docs\"><div class=\"callout\"><strong>Page title and share previews of protected posts and search results.</strong><br/>When a post or photo album is hidden from a visitor by <strong>Protect Detail Pages</strong> (a visitor who is not logged in, a member whose account is not active, or a member whose plan cannot view the post type), the page does not reveal the post in its page information either. The browser tab title, the page description and the preview shown when the link is shared on social media or in messages all use the generic members-only text (\"This Content Is For Members Only\" by default, followed by the website name in the tab title), and the share image is the website's default share image instead of the post's image. The page is also marked noindex, nofollow, so search engines do not index it. Members whose plan can view the post type, and the post's author while their account is active, see the normal page with the post's title, description and image.<br/><br/>The same applies to a post type's search results page hidden by <strong>Protect Search Results</strong> (on its own or together with <strong>Protect Detail Pages</strong>), for every post type, including photo albums, classifieds, products and properties, and whether or not the search has results. A visitor who gets the members-only message instead of the search results sees the generic members-only text as the browser tab title, the page description and the share preview, with the website's default share image, and the page is marked noindex, nofollow, so search engines do not index it. This also holds for the later pages of the results. Members whose plan can view the post type see the normal search results page with the post type's own title and description.</div></div>\n<p><strong>Important:</strong> The <strong>Member Listings</strong> post type only shows one option: <strong>Protect Search Results</strong>. To protect the rest of the member listing pages, use the Members-Only Access settings in Membership Plans, explained in the next section.</p>\n<p>When a post type is set to members only, it shows a <strong>Members Only</strong> badge in the post types list:</p>"
+      },
+      {
+        "heading": "Member Listings / Profile Page / Contact Page / Review Page",
+        "content_html": "<p>The members-only settings for member listings are set per membership plan. To find them, go to:</p>\n<p><strong>Finance » Membership Plans » Edit</strong> (on the plan to set up) <strong>» Search Visibility » Members-Only Access</strong></p>\n<ul><li><strong>Protect Profile Pages</strong> - The members still show in search results, but visitors who are not logged in cannot see their profile pages.</li><li><strong>Protect Contact Page</strong> - The members' contact page becomes members only: visitors need to be logged in to contact these members through the website.</li><li><strong>Protect Write a Review Page</strong> - The page for submitting a review on these members' profiles becomes members only.</li></ul>\n<p><strong>Note:</strong> If the profile pages are protected but the search results are available to visitors who are not logged in, the <strong>See Phone Number</strong> button is also hidden from the search results for members of that plan, to protect their information on that page as well. In this example, the second member's plan protects profile pages:</p>\n<p>The phone number is also hidden from search results pages for <u>Inactive</u> or <u>Past Due</u> members.</p>\n<p>If the contact page is protected for a member, a visitor who is not logged in and clicks <strong>Contact Member</strong> on one of that member's posts sees this message:</p>\n<p><strong>Important:</strong> The plan setting <strong>Can Unregistered Visitors View These Members in Search Results?</strong> overrides the settings above:</p>\n<p>If a custom widget prevents the Members-Only Access setting from working properly, the setting is disabled and the names of the custom widgets causing the conflict are listed below it:</p>"
+      },
+      {
+        "heading": "What Visitors and Members See",
+        "content_html": "<p>A visitor who is not logged in and goes to a members-only page or post sees the <strong>This Content Is For Members Only</strong> message shown above, with links to log in or become a member. A logged-in member whose plan does not include access sees <strong>This Content Is For Upgraded Members</strong>, with a link to upgrade.</p>\n<p>If the member is registered but their account is not active, this message is shown instead:</p>"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904",
+        "alt": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+        "section_heading": "Web Pages / Protect Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610171/original/1kd92qINTMBJBRUQQLBVtsROuiU4L8Mrvg.png?1795021902",
+        "alt": "The Web Page Builder page list, with the red Members Only badge boxed on a protected page's row.",
+        "section_heading": "Web Pages / Protect Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043",
+        "alt": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+        "section_heading": "Web Pages / Protect Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898",
+        "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+        "section_heading": "Member Posts / Protect This Post Type?"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896",
+        "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+        "section_heading": "Member Posts / Protect This Post Type?"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889",
+        "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+        "section_heading": "Member Posts / Protect This Post Type?"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899",
+        "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+        "section_heading": "Member Posts / Protect This Post Type?"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+        "alt": "The Search Visibility tab of a membership plan, with the Members-Only Access menu open listing Protect Profile Pages, Protect Contact Page and Protect Write a Review Page.",
+        "section_heading": "Member Listings / Profile Page / Contact Page / Review Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610170/original/rhBfp2LO8B6y19YvFADWOvraeika_Bk4rw.png?1795021901",
+        "alt": "Two member results in a search: the first shows a See Phone Number button, while the second, whose plan protects profile pages, shows only View Listing and Send Message.",
+        "section_heading": "Member Listings / Profile Page / Contact Page / Review Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610129/original/v23gpTp42gcqaoVLrdNDYeA681lnRBPgDg.png?1795021888",
+        "alt": "A post page where a visitor who is not logged in clicked Contact Member, showing the This Content Is For Members Only pop-up with login and join links.",
+        "section_heading": "Member Listings / Profile Page / Contact Page / Review Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610137/original/5TqtgZqVuGVZiTxBcdeP_CrXFAOyb3Ijsw.png?1795021895",
+        "alt": "The Search Visibility tab of a membership plan, with the Can Unregistered Visitors View These Members in Search Results? setting boxed.",
+        "section_heading": "Member Listings / Profile Page / Contact Page / Review Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610134/original/cwCD9vJ3wjSw_E9HafEpuuZL8ciazfZVHA.png?1795021891",
+        "alt": "The Search Visibility tab with Members-Only Access disabled and a warning that customized widgets are preventing the setting from working, listing the conflicting widget.",
+        "section_heading": "Member Listings / Profile Page / Contact Page / Review Page"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610128/original/Npm7MzD2K50bP7vS41Vy09oimClH0PtpQQ.png?1795021887",
+        "alt": "The message a logged-in member with an inactive account sees on a protected page: Your Account is Not Active, This Area Is Protected, Go To Dashboard For More Details.",
+        "section_heading": "What Visitors and Members See"
+      }
+    ]
+  },
+  {
+    "title": "Finance » Membership Plans - Search Visibility",
+    "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274",
+    "category": "Section: Finance",
+    "folder": "Membership Plans",
+    "sections": [
+      {
+        "heading": null,
+        "content_html": "<p data-identifyelement=\"440\" dir=\"ltr\">In this article, we will go over all the settings available in the \"Search Visibility\" tab: </p>"
+      },
+      {
+        "heading": "Set Visibility Rules Section",
+        "content_html": ""
+      },
+      {
+        "heading": "1. Are These Members Searchable on the Website?",
+        "content_html": "<p data-identifyelement=\"541\" dir=\"ltr\">This setting determines whether these members are searchable (appear on search result pages) on the website</p>\n<ul data-identifyelement=\"488\"><li data-identifyelement=\"543\">If YES, these members will display in search results for users that are permitted to view them.</li><li data-identifyelement=\"543\">If NO, these members will not appear in any search results.</li></ul>"
+      },
+      {
+        "heading": "2. Can Unregistered Visitors View These Members?",
+        "content_html": "<p data-identifyelement=\"547\" dir=\"ltr\">This setting is used when the site is \"Members Only\" and unregistered visitors can or can't view these listings on search results pages.</p>\n<p data-identifyelement=\"549\" dir=\"ltr\">If YES, these members will display on search result pages for users that are not logged in.</p>\n<p data-identifyelement=\"552\" dir=\"ltr\">If the site needs to be members only, please refer to this article: <a data-identifyelement=\"467\" href=\"/support/solutions/articles/5000682638\" rel=\"noopener noreferrer\" target=\"_blank\">Members-Only Content</a></p>"
+      },
+      {
+        "heading": "3. Members-Only Access",
+        "content_html": "<p data-identifyelement=\"552\" dir=\"ltr\">This setting provides more granular control over member profile pages where site owners can hide individual pages of a member profile.</p>\n<p data-identifyelement=\"555\" dir=\"ltr\">This setting will only be available if the <a data-identifyelement=\"477\" href=\"/support/solutions/articles/5000682638\" rel=\"noopener noreferrer\" target=\"_blank\">Members-Only Content</a> add-on is active on a site.</p>\n<p data-identifyelement=\"555\" dir=\"ltr\">If there is a custom widget preventing this setting from working properly, the system will display the name of the custom widget:</p>"
+      },
+      {
+        "heading": "4. Hide Member Profile from Search Engine s?",
+        "content_html": "<p data-identifyelement=\"495\" dir=\"ltr\">If YES, the system adds a 'nofollow, noindex' directive to the member's listing page. Keep in mind that this is only for search engines.</p>"
+      },
+      {
+        "heading": "5. Add \"NOFOLLOW\" to Member Web Links?",
+        "content_html": "<p data-identifyelement=\"555\" dir=\"ltr\">If set to YES, web links on member profile pages will have the \"NOFOLLOW\" attribute. </p>\n<p data-identifyelement=\"499\" dir=\"ltr\">Keep in mind that this is only for search engines. The nofollow tag tells search engines to not follow that link. So search engine bots will skip those links when they crawl the site.</p>"
+      },
+      {
+        "heading": "6. Search Results Priority",
+        "content_html": "<p data-identifyelement=\"462\" dir=\"ltr\">Order in which members with this account level will appear in search results. 0 is the highest priority.</p>\n<p data-identifyelement=\"464\" dir=\"ltr\">For example: If this is the most expensive membership, it is recommended setting this to \"0\". This way this membership plan appears first on search result pages. </p>"
+      },
+      {
+        "heading": "7. Max. Sub-Level Categories Member Can Select",
+        "content_html": "<p data-identifyelement=\"467\" dir=\"ltr\">This setting defines the maximum number of categories a member can be listed in. This will include top-level, sub-level, and sub-sub level categories. </p>\n<p data-identifyelement=\"469\" dir=\"ltr\">For example: If this value is set to 10. Members in this membership will only select up to 10 categories total, including top-level, sub-level, and sub-sub-level categories.</p>\n<ul data-identifyelement=\"510\"><li data-identifyelement=\"470\" dir=\"ltr\">Enter<strong data-identifyelement=\"511\"> 'all'</strong> to automatically list members in all the available sub-categories. </li><li data-identifyelement=\"472\">Enter '<strong data-identifyelement=\"512\">unlimited' </strong>to allow members to select as many categories as they wish.</li></ul>"
+      },
+      {
+        "heading": "8. Membership Plan Search Results URL",
+        "content_html": "<p data-identifyelement=\"527\" dir=\"ltr\">This option allows a unique URL to be assigned to this membership plan.. Each URL needs to be unique and cannot be repeated across plans.</p>\n<p data-identifyelement=\"527\" dir=\"ltr\">If a URL is already specified and saved, a quick link will appear to visit the page while logged in as an administrator:</p>\n<p data-identifyelement=\"531\" dir=\"ltr\">It is NOT possible to use the slug \"pro\" as it will break this feature. If the word \"pro\" needs to be used, please enter \"pro-plan\" to resolve this issue.</p>"
+      },
+      {
+        "heading": "Multi-Location / Service Area Settings",
+        "content_html": ""
+      },
+      {
+        "heading": "1. Location Types Member Can Select",
+        "content_html": "<p data-identifyelement=\"484\" dir=\"ltr\">Select the types of locations this member can be listed in. The options are: Country, State, County, City, and Zip Code. </p>\n<p data-identifyelement=\"487\" dir=\"ltr\">These options are available only if this an add-on <a data-identifyelement=\"522\" href=\"https://www.brilliantdirectories.com/multi-location-listings-add-on\" rel=\"noopener noreferrer\" target=\"_blank\">Multi-Location Listings</a> is active. </p>"
+      },
+      {
+        "heading": "2. Maximum Number of Locations",
+        "content_html": "<p data-identifyelement=\"476\" dir=\"ltr\"> Maximum geographic locations a member can list in. Type<em data-identifyelement=\"515\"> 'all'</em> to auto list members in all locations. </p>\n<p data-identifyelement=\"479\" dir=\"ltr\"><u data-identifyelement=\"517\">NOTE:</u> If this field is not available on the site, it is because this is an add-on called: <a data-identifyelement=\"518\" href=\"https://www.brilliantdirectories.com/multi-location-listings-add-on\" rel=\"noopener noreferrer\" target=\"_blank\">Multi-Location Listings</a>.  </p>"
+      },
+      {
+        "heading": "Highlight Member Profiles",
+        "content_html": "<p data-identifyelement=\"491\" dir=\"ltr\"><strong data-identifyelement=\"492\" dir=\"ltr\">Important Note:</strong> This is an add-on must first be activated on the site. More information about this add-on can be found <a data-identifyelement=\"493\" href=\"/support/solutions/articles/12000058553\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>.</p>\n<p data-identifyelement=\"547\"><strong data-identifyelement=\"548\">Enable Search Results Highlight? </strong>This add-on highlights members of specific membership plans within the member search result pages of the website. </p>\n<p data-identifyelement=\"551\" dir=\"ltr\">It changes the design such as the border, the border color, text color, border width, the displayed text, the font size, text position, and the border radius. </p>\n<p data-identifyelement=\"554\" dir=\"ltr\">Example:</p>"
+      },
+      {
+        "heading": "Hidden Member Profile Settings",
+        "content_html": "<p data-identifyelement=\"496\" dir=\"ltr\"><strong data-identifyelement=\"497\">Important Note:</strong> This is an add-on that needs to be activated first on-site. More information about this add-on can be found <a data-identifyelement=\"498\" dir=\"ltr\" href=\"/support/solutions/articles/12000006714\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>.</p>\n<p data-identifyelement=\"561\" dir=\"ltr\"><strong data-identifyelement=\"565\">Select which other members these members can search for: </strong>The easiest way to determine which options to select is to answer the following question: <em data-identifyelement=\"566\">\"Who can these members search for?\"</em> Select the checkboxes that answer this question.</p>\n<p data-identifyelement=\"564\" dir=\"ltr\">If all options are selected or all options are deselected, these members can search for all valid listings.</p>\n<p data-identifyelement=\"567\" dir=\"ltr\">For example, if these members can search \"Featured\" listings, just select the \"Featured\" membership: </p>"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133502026/original/b6vLEmbw4aqFOtIvRWalBYh004c_QCerQw.png?1698679676"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131881325/original/lmNiZeVBr3h3oCXSJ4h_jnzwIJ3BwKtesg.png?1695748694",
+        "section_heading": "Set Visibility Rules Section"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12098191593/original/fiiY1sHhZxz43i60Ufp7Yq2lwSUDEgA8qQ.png?1631636087",
+        "section_heading": "3. Members-Only Access"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12098191809/original/GPBSL9jOnqShbEyUJd4iysqZndA5-O90AQ.png?1631636344",
+        "section_heading": "3. Members-Only Access"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12114947500/original/YTS5D-_NjrWPERMnHKYlcUyjUgoyK5I9Yg.png?1663864886",
+        "section_heading": "8. Membership Plan Search Results URL"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131881406/original/EB4GVif_Xx84aX6224AfsT5kh_wnHA8rTg.png?1695748751",
+        "section_heading": "Multi-Location / Service Area Settings"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12040630600/original/RW4QIUEe1vrqWQMNQODOZykzLc-ish0Ayg?1536782023",
+        "section_heading": "1. Location Types Member Can Select"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12083882003/original/7JxK2YFpeCzD6h02L2TFjxODapjvT-nsew.png?1603212233",
+        "section_heading": "Highlight Member Profiles"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12058558628/original/iULTvCRg0qsjnddmibLgFfj9CZDQL89Jmg.png?1571761034",
+        "section_heading": "Highlight Member Profiles"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085436772/original/1buLduVyoXoCqdcTVgUlJ2Nxk0V9TOiRcA.png?1606225003",
+        "section_heading": "Hidden Member Profile Settings"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085436818/original/6llDg-Ri5oKQ4kKUbSIiig8s5nvyJfuk8Q.png?1606225040",
+        "section_heading": "Hidden Member Profile Settings"
+      }
+    ]
+  },
+  {
+    "title": "Finance » Membership Plans Overview",
+    "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048836",
+    "category": "Section: Finance",
+    "folder": "Membership Plans",
+    "sections": [
+      {
+        "heading": null,
+        "content_html": "<p data-identifyelement=\"472\" dir=\"ltr\">This section allows administrators to manage membership plans.<br data-identifyelement=\"477\"/><br data-identifyelement=\"478\"/></p>\n<p data-identifyelement=\"473\">At the top are the following columns: </p>"
+      },
+      {
+        "heading": "1. Actions Column",
+        "content_html": "<p dir=\"ltr\">View the sign-up page (if public), edit the membership plan, and perform additional actions.</p>\n<p data-identifyelement=\"480\" dir=\"ltr\"><em data-identifyelement=\"491\" dir=\"ltr\"><strong data-identifyelement=\"492\">NOTE</strong>: If a red button appears in this section, members cannot sign up for this membership plan. This setting can be managed in Pricing » Disable Signups for This Product » Yes..  Scroll down to the bottom to access the \"Pricing\" documentation.</em></p>\n<p data-identifyelement=\"480\" dir=\"ltr\">Hover over the <strong data-identifyelement=\"482\">Actions</strong> <strong data-identifyelement=\"483\" dir=\"ltr\">button</strong> and choose an action from the dropdown. Actions include:  </p>\n<ul data-identifyelement=\"494\"><li data-identifyelement=\"480\" dir=\"ltr\">Clone Membership Plan.</li><li data-identifyelement=\"480\" dir=\"ltr\">Copy Sign Up Link.</li><li data-identifyelement=\"480\" dir=\"ltr\">Move members from one membership to another.</li><li data-identifyelement=\"480\" dir=\"ltr\">Email Sign Up Link.  </li><li data-identifyelement=\"480\" dir=\"ltr\">Delete the membership plan. </li></ul>"
+      },
+      {
+        "heading": "2. Plan Details",
+        "content_html": "<p>This section displays key information about each membership plan, including:</p>\n<ul data-end=\"578\" data-identifyelement=\"496\" data-start=\"203\"><li data-end=\"285\" data-identifyelement=\"497\" data-start=\"203\"><strong data-end=\"219\" data-identifyelement=\"498\" data-start=\"205\" dir=\"ltr\">1. Membership Plan Name:</strong> The name of the membership plan (e.g., <em data-end=\"281\" data-identifyelement=\"499\" data-start=\"259\">General User Account</em>).</li><li data-end=\"380\" data-identifyelement=\"500\" data-start=\"286\"><strong data-end=\"300\" data-identifyelement=\"501\" data-start=\"288\" dir=\"ltr\">2. Membership Plan ID:</strong> A unique identifier for each membership plan (e.g., <em data-end=\"376\" data-identifyelement=\"502\" data-start=\"353\">Membership Plan ID: 5</em>).</li><li data-end=\"481\" data-identifyelement=\"503\" data-start=\"381\"><strong data-end=\"397\" data-identifyelement=\"504\" data-start=\"383\" dir=\"ltr\">3. Membership Plan Type:</strong> Indicates whether the plan is <strong data-end=\"436\" data-identifyelement=\"505\" data-start=\"428\">Free</strong>, <strong data-end=\"446\" data-identifyelement=\"506\" data-start=\"438\">Paid</strong>, or a <strong data-end=\"470\" data-identifyelement=\"507\" data-start=\"453\">Claim Listing</strong> account.</li><li data-end=\"578\" data-identifyelement=\"508\" data-start=\"482\"><strong data-end=\"506\" data-identifyelement=\"509\" data-start=\"484\" dir=\"ltr\">4. Last Updated Date:</strong> The most recent date when any changes were made to the plan settings.</li></ul>\n<p data-end=\"663\" data-identifyelement=\"512\" data-start=\"580\" dir=\"ltr\">This information helps admins quickly identify and manage their membership plans.</p>"
+      },
+      {
+        "heading": "3. Members",
+        "content_html": "<p dir=\"ltr\">This section displays the number of members assigned to the membership plan. Click it to view member information. This section also displays the total 'Payments Received' for the membership plan.</p>"
+      },
+      {
+        "heading": "4. Post Publishing",
+        "content_html": "<p dir=\"ltr\">This section displays all post types enabled for the membership plan.</p>"
+      },
+      {
+        "heading": "5. Pricing",
+        "content_html": "<p dir=\"ltr\">This section displays lead pricing and available subscription rates, including monthly, quarterly, semiannual, and yearly options.If no lead prices are displayed, the membership plan is free, and leads are available at no cost.</p>"
+      },
+      {
+        "heading": "6. Search Rules",
+        "content_html": "<p dir=\"ltr\">This section shows whether the membership plan is searchable on the website or not.</p>\n<ul data-identifyelement=\"511\"><li data-identifyelement=\"512\" dir=\"ltr\">Search Visibility.</li><li data-identifyelement=\"513\">The Search Results Priority.</li><li data-identifyelement=\"514\" dir=\"ltr\">Category Limit.</li><li data-identifyelement=\"515\">Max. Location Limit.</li></ul>"
+      },
+      {
+        "heading": "7. Search by Keyword",
+        "content_html": "<p data-end=\"289\" data-start=\"115\">This feature allows admins to quickly locate a specific membership plan by typing a <strong data-end=\"238\" data-start=\"227\">keyword</strong> or the <strong data-end=\"268\" data-start=\"246\">Membership Plan ID</strong> in the search bar.</p>\n<p data-end=\"474\" data-start=\"291\" dir=\"ltr\">Use this tool to find plans efficiently when managing multiple memberships. For example, search by the plan name (“Featured Plan”) or directly by its ID (“2”) to bring it up instantly.</p>"
+      },
+      {
+        "heading": "Editing Membership Plans",
+        "content_html": "<p data-identifyelement=\"520\" dir=\"ltr\">Membership plans can be edited from the <strong>Actions</strong> section.</p>\n<p data-identifyelement=\"529\" dir=\"ltr\">The membership plan settings are divided into five sections:</p>"
+      },
+      {
+        "heading": "Documentation for each tab",
+        "content_html": "<p data-identifyelement=\"539\" dir=\"ltr\">Select a link below to learn more about the settings in each section</p>\n<p data-identifyelement=\"542\"><strong data-identifyelement=\"543\"><a data-identifyelement=\"544\" href=\"/support/solutions/articles/12000048891\" rel=\"noopener noreferrer\" target=\"_blank\">1. Sign Ups &amp; Upgrades</a></strong></p>\n<p data-identifyelement=\"545\"><strong data-identifyelement=\"546\"><a data-identifyelement=\"547\" href=\"/support/solutions/articles/12000049272\" rel=\"noopener noreferrer\" target=\"_blank\">2. Profile Page</a></strong></p>\n<p data-identifyelement=\"548\"><strong data-identifyelement=\"549\"><a data-identifyelement=\"550\" href=\"/support/solutions/articles/12000049066\" rel=\"noopener noreferrer\" target=\"_blank\">3. Member Dashboard</a></strong></p>\n<p data-identifyelement=\"551\"><strong data-identifyelement=\"552\"><a data-identifyelement=\"553\" href=\"/support/solutions/articles/12000049274\" rel=\"noopener noreferrer\" target=\"_blank\">4. Search Visibility</a></strong></p>\n<p data-identifyelement=\"554\"><strong data-identifyelement=\"555\"><a data-identifyelement=\"556\" href=\"/support/solutions/articles/12000048893\" rel=\"noopener noreferrer\" target=\"_blank\">5. Post Publishing</a></strong></p>"
+      },
+      {
+        "heading": "Additional Functionality",
+        "content_html": "<p data-identifyelement=\"561\" dir=\"ltr\">There is no need to return to the membership plan’s checkout page. Now, a button next to the search bar opens the live form directly:</p>\n<p data-identifyelement=\"582\" dir=\"ltr\"><br data-identifyelement=\"584\"/>A Keyword Search option is available in the top-right corner of the page. It searches across all tabs simultaneously:<br/><br data-identifyelement=\"496\"/></p>\n<p data-identifyelement=\"582\" dir=\"ltr\">For example, to find the ‘<em>Articles</em>’ post type within the membership plan settings, enter ‘<em>Articles</em>’ in the search field. The system will display the tab where it is located</p>"
+      }
+    ],
+    "screenshots": [
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170355732/original/mBpybJFKY6tcB9x27LU-xCCfUWdLIeA1Pg.png?1762864612"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12126977321/original/FRPd2Ce_G94cvNt4_YHJfXc7-ED0W1iN4A.png?1686845385",
+        "section_heading": "1. Actions Column"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156920892/original/PBrjjFfL6xai4QIcCcJntEh5KJ5DlCwfoQ.png?1739458379",
+        "section_heading": "2. Plan Details"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127299345/original/Ohs7Jt4Pug-kRrkiaPg_vw5rTJojLiQoMA.gif?1687432565",
+        "section_heading": "4. Post Publishing"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12060107605/original/6k7_1XE3o3WqiEVMiqEgIE7M8XKq9Ocxog.png?1574437353",
+        "section_heading": "Editing Membership Plans"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131986547/original/xv9oFr_4ijDqb1Aj9cYOXxCCZgAF69VguA.png?1695906840",
+        "section_heading": "Editing Membership Plans"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12083878945/original/NHc6o9E-q_iD0z0fFYg0PYzQ6GkdfTZUKA.gif?1603208336",
+        "section_heading": "Additional Functionality"
+      },
+      {
+        "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131986655/original/EBc64OPvyfURlXt63pUGKLjjxkHTCxHpXg.png?1695906920",
+        "section_heading": "Additional Functionality"
+      }
+    ]
+  }
+]
