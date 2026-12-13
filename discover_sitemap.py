@@ -26,6 +26,7 @@ def discover(start=START):
     visited = set()
     found = {"articles": set(), "folders": set(), "categories": set(), "other": set()}
     failures = []
+    article_lastmod = {}
     while pending:
         sitemap = pending.pop()
         if sitemap in visited:
@@ -40,11 +41,16 @@ def discover(start=START):
                 loc = entry.findtext("s:loc", namespaces=NS)
                 url = normalize(loc) if loc else None
                 if not url:
+                    if kind == "sitemapindex":
+                        failures.append("Invalid or out-of-scope nested sitemap in " + sitemap)
                     continue
                 if kind == "sitemapindex":
                     pending.append(url)
                 elif re.fullmatch(r"/support/solutions/articles/\d+[^/]*", urlsplit(url).path):
                     found["articles"].add(url)
+                    lastmod = entry.findtext("s:lastmod", namespaces=NS)
+                    if lastmod:
+                        article_lastmod[url] = lastmod.strip()
                 elif re.fullmatch(r"/support/solutions/folders/\d+[^/]*", urlsplit(url).path):
                     found["folders"].add(url)
                 elif re.fullmatch(r"/support/solutions/\d+[^/]*", urlsplit(url).path):
@@ -54,7 +60,7 @@ def discover(start=START):
         except (URLError, TimeoutError, ValueError, ElementTree.ParseError) as error:
             logging.error("Failed sitemap %s: %s", sitemap, error)
             failures.append(sitemap)
-    return {"sitemaps": sorted(visited), **{k: sorted(v) for k, v in found.items()}, "failed_sitemaps": failures}
+    return {"sitemaps": sorted(visited), **{k: sorted(v) for k, v in found.items()}, "failed_sitemaps": failures, "article_lastmod": article_lastmod}
 
 
 if __name__ == "__main__":

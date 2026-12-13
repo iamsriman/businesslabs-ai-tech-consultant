@@ -3,5 +3,8 @@
 __pycache__/
 knowledge_index.sqlite3
 crawl_state.sqlite3
+expert_reviews.sqlite3
+.verify_env/
 
 /.venv312/
+logs/

@@ -1,0 +1,15 @@
+{
+  "saved_results": 5007,
+  "candidate_urls": 1211,
+  "accepted_urls": 544,
+  "accepted_occurrences": 545,
+  "skipped_private": 81,
+  "skipped_unusable": 41,
+  "skipped_unrelated": 545,
+  "failures": 5,
+  "unreadable": 7,
+  "unique_docs": 545,
+  "new_index_records": 0,
+  "dry_run": false,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

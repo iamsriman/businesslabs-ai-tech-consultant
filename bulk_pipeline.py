@@ -7,10 +7,12 @@ import sys
 import time
 from pathlib import Path
 from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 from article_extractor import extract_article, fetch
 from caption_screenshot import caption_image, download, settings
 from discover_sitemap import discover
+from refresh_planner import apply_plan, baseline_rows, plan_refresh, save_baseline
 
 STATE = Path("crawl_state.sqlite3")
 MANIFEST = Path("sitemap_manifest.json")
@@ -19,8 +21,11 @@ PAUSE = 1.0
 MAX_ATTEMPTS = 3
 
 
-def connect(path=STATE):
-    db = sqlite3.connect(path)
+def connect(path=STATE, read_only=False):
+    if read_only and path != ":memory:":
+        db = sqlite3.connect(f"file:{Path(path).resolve()}?mode=ro", uri=True)
+    else:
+        db = sqlite3.connect(path)
     db.row_factory = sqlite3.Row
     db.executescript("""
     CREATE TABLE IF NOT EXISTS articles (url TEXT PRIMARY KEY, content_hash TEXT, record TEXT, lastmod TEXT, deleted INTEGER DEFAULT 0);
@@ -31,12 +36,35 @@ def connect(path=STATE):
     CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, kind TEXT, url TEXT, detail TEXT, created TEXT DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
     """)
+    for column in ("etag TEXT", "last_modified TEXT"):
+        try:
+            db.execute(f"ALTER TABLE jobs ADD COLUMN {column}")
+        except sqlite3.OperationalError:
+            pass
     return db
 
 
 def event(db, kind, url, detail=""):
     db.execute("INSERT INTO events(kind,url,detail) VALUES (?,?,?)", (kind, url, detail))
     db.commit()
+
+
+def fetch_with_validators(url, etag=None, last_modified=None):
+    if not etag and not last_modified:
+        return fetch(url), False
+    headers = {"User-Agent": "BusinessLabsArticleExtractor/1.0"}
+    if etag:
+        headers["If-None-Match"] = etag
+    if last_modified:
+        headers["If-Modified-Since"] = last_modified
+    request = Request(url, headers=headers)
+    try:
+        with urlopen(request, timeout=20) as response:
+            return response.read(), False
+    except HTTPError as error:
+        if error.code == 304:
+            return None, True
+        raise
 
 
 def seed(db):
@@ -86,7 +114,12 @@ def crawl_batch(db, limit=BATCH, sleep=time.sleep):
         for attempt in range(MAX_ATTEMPTS):
             db.execute("UPDATE jobs SET attempts=attempts+1 WHERE url=?", (url,)); db.commit()
             try:
-                raw = fetch(url)
+                raw, not_modified = fetch_with_validators(url, job["etag"], job["last_modified"])
+                if not_modified:
+                    db.execute("UPDATE jobs SET status='done' WHERE url=?", (url,))
+                    db.commit()
+                    event(db, "unchanged", url, "conditional 304")
+                    break
                 record = extract_article(raw, url)
                 body = json.dumps(record, ensure_ascii=False, sort_keys=True)
                 digest = hashlib.sha256(body.encode()).hexdigest()
@@ -120,7 +153,7 @@ def crawl_batch(db, limit=BATCH, sleep=time.sleep):
 def confirm_deletions(db, sleep=time.sleep):
     if not db.execute("SELECT 1 FROM meta WHERE key='snapshot_complete' AND value='1'").fetchone():
         return
-    if db.execute("SELECT 1 FROM jobs WHERE status != 'done' LIMIT 1").fetchone():
+    if db.execute("SELECT 1 FROM jobs WHERE status NOT IN ('done','unavailable') LIMIT 1").fetchone():
         return
     missing = db.execute("SELECT url FROM articles WHERE deleted=0 AND url NOT IN (SELECT url FROM jobs)").fetchall()
     for row in missing:
@@ -201,12 +234,32 @@ def caption_batch(db, limit=BATCH, sleep=time.sleep):
 
 
 def sync_index(db):
-    from knowledge import build
+    import knowledge
     articles = [json.loads(r[0]) for r in db.execute("SELECT record FROM articles WHERE deleted=0 AND record IS NOT NULL")]
     captions = [json.loads(r[0]) for r in db.execute("SELECT record FROM captions")]
     hashes = {(r[0], r[1]): r[2] for r in db.execute("SELECT article_url,image_url,image_hash FROM image_hashes")}
+    live_urls = {a["source_url"] for a in articles}
+    live_images = {image.get("url") for article in articles for image in article.get("screenshots", []) if image.get("url")}
+    supplemental = []
+    # Coverage/OCR is incrementally added outside crawl_state.sqlite3. Carry
+    # forward only evidence still attached to a live article and image so a
+    # refresh cannot resurrect removed material or discard unchanged OCR.
+    if knowledge.DB.exists():
+        try:
+            from contextlib import closing
+            with closing(sqlite3.connect(knowledge.DB)) as old:
+                rows = old.execute("SELECT document FROM passages").fetchall()
+            for (raw,) in rows:
+                document = json.loads(raw)
+                if document.get("kind") not in {"screenshot_ocr", "screenshot_evidence"}:
+                    continue
+                if document.get("url") not in live_urls or document.get("image_url") not in live_images:
+                    continue
+                supplemental.append(document)
+        except (OSError, sqlite3.Error, ValueError, TypeError):
+            supplemental = []
     if articles:
-        build(articles, captions, hashes)
+        knowledge.build(articles, captions, hashes, supplemental)
 
 
 def main():
@@ -214,13 +267,22 @@ def main():
     parser.add_argument("command", choices=["plan", "crawl", "captions", "refresh", "report"])
     parser.add_argument("--go", action="store_true")
     parser.add_argument("--all", action="store_true", help="Continue sequential batches until finished or stopped")
+    parser.add_argument("--with-captions", action="store_true", help="Explicitly enable paid-capable image processing during refresh")
+    parser.add_argument("--max-articles", type=int, default=2000, help="Safety ceiling for discovered or pending article jobs")
+    parser.add_argument("--plan-only", action="store_true", help="Discover and print a refresh plan without article fetches or index writes")
     args = parser.parse_args()
     if args.command == "plan":
         plan(); return 0
-    if args.command in ("crawl", "captions", "refresh") and not args.go:
+    if args.command in ("crawl", "captions", "refresh") and not args.go and not args.plan_only:
         print("Live processing requires --go after reviewing the plan."); return 2
-    with connect() as db:
-        seed(db)
+    with connect(read_only=args.plan_only) as db:
+        if not args.plan_only:
+            seed(db)
+        if args.command == "refresh" and args.plan_only:
+            snapshot = discover()
+            refresh_plan = plan_refresh(db, snapshot, create_tables=False)
+            print(json.dumps({"discovered": len(set(snapshot.get("articles", []))), "plan": refresh_plan.to_dict()}, indent=2))
+            return 0 if refresh_plan.status in {"delta", "conditional"} else 4
         if args.command == "report":
             for kind, count in db.execute("SELECT kind,COUNT(*) FROM events GROUP BY kind ORDER BY kind"):
                 print(kind, count)
@@ -231,14 +293,37 @@ def main():
             for row in db.execute("SELECT kind,url,detail FROM events WHERE kind IN ('fetch_failure','image_failure','missing_image','quota_skip','discovery_failure','deletion_unconfirmed') ORDER BY id"):
                 print(dict(row))
             return 0
-        active = db.execute("SELECT 1 FROM meta WHERE key='snapshot_complete' AND value='1'").fetchone()
+        active = db.execute("SELECT 1 FROM jobs WHERE status IN ('pending','failed') LIMIT 1").fetchone()
+        snapshot = None
+        if args.command == "refresh" and active:
+            baseline, _ = baseline_rows(db)
+            if not baseline:
+                print("Refresh blocked: the current pending/failed jobs belong to an interrupted snapshot, and no completed baseline is available. No article fetches started.")
+                return 4
+            raw = db.execute("SELECT value FROM meta WHERE key='refresh_manifest'").fetchone()
+            if raw:
+                snapshot = json.loads(raw[0])
         if (args.command == "refresh" and not active) or (args.command == "crawl" and not db.execute("SELECT 1 FROM jobs LIMIT 1").fetchone()):
             snapshot = discover() if args.command == "refresh" else json.loads(MANIFEST.read_text(encoding="utf-8"))
-            if not start_snapshot(db, snapshot):
+            discovered = len(set(snapshot.get("articles", [])))
+            if args.max_articles > 0 and discovered > args.max_articles:
+                print(f"Safety stop: discovered {discovered} article URLs, above --max-articles {args.max_articles}; no article fetches started.")
+                return 3
+            if args.command == "refresh":
+                refresh_plan = plan_refresh(db, snapshot)
+                if refresh_plan.status not in {"delta", "conditional"}:
+                    print("Refresh blocked: " + refresh_plan.reason + "; no article fetches started.")
+                    return 4
+                apply_plan(db, snapshot, refresh_plan)
+            elif not start_snapshot(db, snapshot):
                 print("Discovery incomplete; existing index retained, no deletions."); return 1
             if args.command == "refresh":
                 db.execute("UPDATE image_jobs SET status='pending'"); db.commit()
         if args.command in ("crawl", "refresh"):
+            pending_now = db.execute("SELECT COUNT(*) FROM jobs WHERE status IN ('pending','failed')").fetchone()[0]
+            if args.max_articles > 0 and pending_now > args.max_articles:
+                print(f"Safety stop: {pending_now} pending article jobs, above --max-articles {args.max_articles}; no article fetches started.")
+                return 3
             while True:
                 count, quota = crawl_batch(db)
                 sync_index(db)
@@ -248,11 +333,13 @@ def main():
                     break
             if not quota:
                 confirm_deletions(db)
-                complete = not db.execute("SELECT 1 FROM jobs WHERE status != 'done' LIMIT 1").fetchone()
+                complete = not db.execute("SELECT 1 FROM jobs WHERE status NOT IN ('done','unavailable') LIMIT 1").fetchone()
                 if complete:
                     db.execute("UPDATE meta SET value='finished' WHERE key='snapshot_complete'"); db.commit()
+                    if args.command == "refresh" and snapshot:
+                        save_baseline(db, snapshot)
                 sync_index(db)
-                if complete and args.command == "refresh":
+                if complete and args.command == "refresh" and args.with_captions:
                     db.execute("UPDATE image_jobs SET status='pending' WHERE status='failed'"); db.commit()
                     while True:
                         count, quota = caption_batch(db)
@@ -260,7 +347,7 @@ def main():
                         print(f"Caption batch processed {count}; quota stop {quota}.")
                         if quota or not args.all or count < BATCH:
                             break
-            return int(quota or db.execute("SELECT 1 FROM jobs WHERE status != 'done' LIMIT 1").fetchone() is not None or (args.command == "refresh" and db.execute("SELECT 1 FROM image_jobs WHERE status != 'done' LIMIT 1").fetchone() is not None))
+            return int(quota or db.execute("SELECT 1 FROM jobs WHERE status NOT IN ('done','unavailable') LIMIT 1").fetchone() is not None or (args.command == "refresh" and args.with_captions and db.execute("SELECT 1 FROM image_jobs WHERE status != 'done' LIMIT 1").fetchone() is not None))
         db.execute("UPDATE image_jobs SET status='pending' WHERE status='failed'"); db.commit()
         while True:
             count, quota = caption_batch(db)

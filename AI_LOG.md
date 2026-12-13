@@ -1,0 +1,25 @@
+# BusinessLabs Task 1 AI and retrieval log
+
+- The extractor and sitemap manifest were built before the resumable crawl. The crawl completed 1,559 articles and recorded one confirmed 404 as unavailable.
+- The saved index contains 1,559 article URLs. Saved OCR contains 5,007 results, 7 unreadable images, and 5 failures; 3,876 accepted OCR records were added incrementally after filtering garbled text and contact details.
+- A screenshot-only retrieval check returned the saved OCR passage for the verified-badge widget with its article URL, section, screenshot URL, and local OCR provenance.
+- OCR filtering rejects contact-bearing records; a small local redaction test removes email/phone tokens and keeps only the resulting text when the usefulness heuristic still passes. No OCR was rerun.
+- The live endpoint initially auto-selected Groq and received HTTP 403. `ANSWER_PROVIDER=gemini` is now explicit. On a network-enabled local server, the members-only question and screenshot Widget Name question answered with source metadata; an unsupported password question returned `needs_expert` and a ticket.
+- Provider failures now log a category and status code without response bodies, keys, or secrets. Expert-review fixtures prove drafts are excluded and approved answers become searchable with provenance.
+- Refresh fixtures passed for new, edited, unchanged, removed, interrupted, quota, failed-sitemap, and repeated-identical refresh cases. No daily schedule is active.
+- Refresh indexing now carries forward saved `screenshot_evidence` and `screenshot_ocr` only while their article and image URLs remain live; a fixture covers preservation and removal without touching the production index.
+- The 22-case model comparison remains pending because expected-answer approval and verified no-billing authorization are missing. No scores or spend were invented.
+- A read-only review of the 1,211 contact/URL OCR skips accepted 544 unique screenshots (545 article/section passages) after local redaction, URL removal, privacy checks, and article-anchor checks. Current deduplicated coverage is 5,428/6,169; 741 remain unresolved. No OCR, image download, hosted model call, or full index rebuild occurred.
+- `schedule_refresh.ps1` is registered as `BusinessLabs-Task1-Refresh` for 02:00 IST with missed-start recovery, battery-safe settings, `IgnoreNew` overlap handling, and a 2,000-URL safety ceiling. The bounded on-demand run fetched 10 article pages, all were unchanged, no articles were added/edited/removed, and 1,550 pending jobs remained. The process exit code was 1 because the bounded invocation intentionally stopped with pending work; its log recorded the batch and exit code.
+- Evaluation packet review found 22 unrun cases, current packet hash unchanged, and no authorization file. Expected hosted answer calls are 44 (22 per model), with no runner retries; no hosted evaluation was sent.
+- Before the first scheduled run, the task was disabled by approval. The read-only live planner discovered 1,560 sitemap URLs and blocked with `interrupted snapshot is not a baseline`; the checkpoint remained 10 done / 1,550 pending, with no index or crawl-state writes. Offline fixtures now cover reliable-lastmod deltas, repeated unchanged snapshots, additions/edits/removals, and bounded conditional revalidation.
+- The earlier “no daily schedule” entry predates registration; current authoritative state is registered but disabled pending a trustworthy baseline.
+- Screenshot closeout review used saved files only: 5,428/6,169 URLs remain covered, 741 unresolved (667 contact/URL, 62 garbled/unusable, 7 unreadable, 5 failed). Of 729 saved OCR gaps, 267 matched important article/section terms for bounded review; none passed the privacy/readability/relevance gate, so the index was unchanged. Both evaluation screenshot URLs are already indexed.
+
+No Task 2 or Task 3 implementation was started. No commit or push was made.
+
+- Evaluation runner closeout: the candidate was switched from the earlier Groq/Qwen plan to OpenRouter `nvidia/nemotron-3.5-lightning:free`; Gemini remains `gemini-3.1-flash-lite-preview`. The live chatbot remains `ANSWER_PROVIDER=gemini`.
+- The 22-case packet hash remains `6e90ac21ec7bc6babca1786e2cf2cc60c0704d1d6d889259cdb84202ef906c01`. A local scan found no email-like or phone-like tokens in the questions or retrieved passages. No hosted access probe or 44-call evaluation was made; authorization is absent.
+- Offline evaluation tests cover exact model pinning, no fallback, mismatched-model rejection, packet safety, and the authorization gate. The full local suite passed 40 tests in this closeout.
+- Daily refresh remains deferred and disabled; its code and schedule were not changed.
+- One user-approved OpenRouter NVIDIA probe reached the provider but returned a null message content before the old probe parser could record HTTP status, returned model, or cost. No retry or evaluation calls were made; the parser was fixed locally to handle null probe content, pending explicit retry approval.

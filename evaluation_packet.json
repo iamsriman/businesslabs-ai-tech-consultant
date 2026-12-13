@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "T01",
+    "kind": "Product",
+    "question": "How do I make a web page members-only?",
+    "expected": "Edit it in Web Page Builder; Page Details → Protect Page → Only Allow Members; save. A, Web Pages.",
+    "evidence": [
+      {
+        "id": "84f76c609a13f977da04c420",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "6628d85ceaa717044fee3ce5",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "A login is required to view the protected page. Go to My Content » Web Page Builder and click Edit on the page that should only be available to members. In the Page Details tab on the right, set Protect Page to Only Allow Members . To allow only some membership plans, select them in Limit to Specific Membership Plans . Leaving all plans unchecked allows all members. Click Save Changes . Pages that are already members only show a Members Only badge in the Web Page Builder list: Important Note: When a page is protected, Search Engine Indexing under Advanced Options on the Page Options tab switches to NoIndex, NoFollow and is locked, marked (Auto-Applied to Protected Pages). Search engines then only index publicly available pages, and the protected page is left out of the sitemap.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904"
+          },
+          {
+            "alt": "The Web Page Builder page list, with the red Members Only badge boxed on a protected page's row.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610171/original/1kd92qINTMBJBRUQQLBVtsROuiU4L8Mrvg.png?1795021902"
+          },
+          {
+            "alt": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043"
+          }
+        ]
+      },
+      {
+        "id": "053c7b7c1744485020c6d8c1",
+        "title": "Webpage Builder: Page Details Tab & Page Options Tab",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047142-webpage-builder-page-details-tab-page-options-tab",
+        "section": "Search Engine Indexing",
+        "text": "Controls how search engines treat the page: Default (Site Setting) : the page follows the website's Search Engine Visibility setting. More information: Settings » General Settings Tab NoIndex, Follow : search engines leave the page out of search results but still follow its links. NoIndex, NoFollow : search engines leave the page out of search results and do not follow its links. A page set to either NoIndex choice is also left out of the sitemap. When the page is protected with Protect Page on the Page Details tab, Search Engine Indexing switches to NoIndex, NoFollow and is locked, marked (Auto-Applied to Protected Pages). More information: Members-Only Content On a page whose Page Type is Custom Widget as Web Page , the same setting is labeled Exclude from Sitemap and offers the same three choices.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "Advanced Options on the Page Options tab, with Search Engine Indexing set to NoIndex, Follow boxed.",
+            "section_heading": "Search Engine Indexing",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324010/original/3sUtJEQnG8JUi1uUdLyXsHBeesolzEd6Tg.png?1796317976"
+          },
+          {
+            "alt": "Search Engine Indexing on a protected page, locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+            "section_heading": "Search Engine Indexing",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324008/original/nUg1fLYKinJDmDEZB1LoES_g_UzRW-Ex3g.png?1796317975"
+          }
+        ]
+      },
+      {
+        "id": "4106c71ba1ce3e7d65608131",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "The members-only settings for member listings are set per membership plan. To find them, go to: Finance » Membership Plans » Edit (on the plan to set up) » Search Visibility » Members-Only Access Protect Profile Pages - The members still show in search results, but visitors who are not logged in cannot see their profile pages. Protect Contact Page - The members' contact page becomes members only: visitors need to be logged in to contact these members through the website. Protect Write a Review Page - The page for submitting a review on these members' profiles becomes members only.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Search Visibility tab of a membership plan, with the Members-Only Access menu open listing Protect Profile Pages, Protect Contact Page and Protect Write a Review Page.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893"
+          },
+          {
+            "alt": "Two member results in a search: the first shows a See Phone Number button, while the second, whose plan protects profile pages, shows only View Listing and Send Message.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610170/original/rhBfp2LO8B6y19YvFADWOvraeika_Bk4rw.png?1795021901"
+          },
+          {
+            "alt": "A post page where a visitor who is not logged in clicked Contact Member, showing the This Content Is For Members Only pop-up with login and join links.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610129/original/v23gpTp42gcqaoVLrdNDYeA681lnRBPgDg.png?1795021888"
+          },
+          {
+            "alt": "The Search Visibility tab of a membership plan, with the Can Unregistered Visitors View These Members in Search Results? setting boxed.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610137/original/5TqtgZqVuGVZiTxBcdeP_CrXFAOyb3Ijsw.png?1795021895"
+          },
+          {
+            "alt": "The Search Visibility tab with Members-Only Access disabled and a warning that customized widgets are preventing the setting from working, listing the conflicting widget.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610134/original/cwCD9vJ3wjSw_E9HafEpuuZL8ciazfZVHA.png?1795021891"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T02",
+    "kind": "Paraphrase",
+    "question": "How can I keep non-members from opening a page?",
+    "expected": "Set Protect Page to Only Allow Members. A, Web Pages.",
+    "evidence": [
+      {
+        "id": "6628d85ceaa717044fee3ce5",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "A login is required to view the protected page. Go to My Content » Web Page Builder and click Edit on the page that should only be available to members. In the Page Details tab on the right, set Protect Page to Only Allow Members . To allow only some membership plans, select them in Limit to Specific Membership Plans . Leaving all plans unchecked allows all members. Click Save Changes . Pages that are already members only show a Members Only badge in the Web Page Builder list: Important Note: When a page is protected, Search Engine Indexing under Advanced Options on the Page Options tab switches to NoIndex, NoFollow and is locked, marked (Auto-Applied to Protected Pages). Search engines then only index publicly available pages, and the protected page is left out of the sitemap.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904"
+          },
+          {
+            "alt": "The Web Page Builder page list, with the red Members Only badge boxed on a protected page's row.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610171/original/1kd92qINTMBJBRUQQLBVtsROuiU4L8Mrvg.png?1795021902"
+          },
+          {
+            "alt": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043"
+          }
+        ]
+      },
+      {
+        "id": "7091c98db3390eb85665d471",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "4. Hide Member Profile from Search Engine s?",
+        "text": "If YES, the system adds a 'nofollow, noindex' directive to the member's listing page. Keep in mind that this is only for search engines.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "d912a1c063c4695fe9464249",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "3. Members-Only Access",
+        "text": "This setting provides more granular control over member profile pages where site owners can hide individual pages of a member profile. This setting will only be available if the Members-Only Content add-on is active on a site. If there is a custom widget preventing this setting from working properly, the system will display the name of the custom widget:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "3. Members-Only Access",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12098191593/original/fiiY1sHhZxz43i60Ufp7Yq2lwSUDEgA8qQ.png?1631636087"
+          },
+          {
+            "section_heading": "3. Members-Only Access",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12098191809/original/GPBSL9jOnqShbEyUJd4iysqZndA5-O90AQ.png?1631636344"
+          }
+        ]
+      },
+      {
+        "id": "ec77c95a4bc1ae8b123f3f28",
+        "title": "Webpage Builder: Page Details Tab & Page Options Tab",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047142-webpage-builder-page-details-tab-page-options-tab",
+        "section": "3. Protect Page",
+        "text": "Restricts who can view the page, for example only logged-in members. When a page is protected, Search Engine Indexing on the Page Options tab is set to NoIndex, NoFollow and locked. This requires the Members-Only add-on.",
+        "kind": "article",
+        "screenshots": []
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T03",
+    "kind": "Product",
+    "question": "Can a protected web page be limited to particular plans?",
+    "expected": "Yes; select plans under Limit to Specific Membership Plans. A, Web Pages.",
+    "evidence": [
+      {
+        "id": "6628d85ceaa717044fee3ce5",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "A login is required to view the protected page. Go to My Content » Web Page Builder and click Edit on the page that should only be available to members. In the Page Details tab on the right, set Protect Page to Only Allow Members . To allow only some membership plans, select them in Limit to Specific Membership Plans . Leaving all plans unchecked allows all members. Click Save Changes . Pages that are already members only show a Members Only badge in the Web Page Builder list: Important Note: When a page is protected, Search Engine Indexing under Advanced Options on the Page Options tab switches to NoIndex, NoFollow and is locked, marked (Auto-Applied to Protected Pages). Search engines then only index publicly available pages, and the protected page is left out of the sitemap.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904"
+          },
+          {
+            "alt": "The Web Page Builder page list, with the red Members Only badge boxed on a protected page's row.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610171/original/1kd92qINTMBJBRUQQLBVtsROuiU4L8Mrvg.png?1795021902"
+          },
+          {
+            "alt": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043"
+          }
+        ]
+      },
+      {
+        "id": "84f76c609a13f977da04c420",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "232c7350ef528f9a891393a9",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "ec77c95a4bc1ae8b123f3f28",
+        "title": "Webpage Builder: Page Details Tab & Page Options Tab",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047142-webpage-builder-page-details-tab-page-options-tab",
+        "section": "3. Protect Page",
+        "text": "Restricts who can view the page, for example only logged-in members. When a page is protected, Search Engine Indexing on the Page Options tab is set to NoIndex, NoFollow and locked. This requires the Members-Only add-on.",
+        "kind": "article",
+        "screenshots": []
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T04",
+    "kind": "Product",
+    "question": "What happens when no membership plans are selected for a protected page?",
+    "expected": "All members are allowed. A, Web Pages.",
+    "evidence": [
+      {
+        "id": "6628d85ceaa717044fee3ce5",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "A login is required to view the protected page. Go to My Content » Web Page Builder and click Edit on the page that should only be available to members. In the Page Details tab on the right, set Protect Page to Only Allow Members . To allow only some membership plans, select them in Limit to Specific Membership Plans . Leaving all plans unchecked allows all members. Click Save Changes . Pages that are already members only show a Members Only badge in the Web Page Builder list: Important Note: When a page is protected, Search Engine Indexing under Advanced Options on the Page Options tab switches to NoIndex, NoFollow and is locked, marked (Auto-Applied to Protected Pages). Search engines then only index publicly available pages, and the protected page is left out of the sitemap.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904"
+          },
+          {
+            "alt": "The Web Page Builder page list, with the red Members Only badge boxed on a protected page's row.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610171/original/1kd92qINTMBJBRUQQLBVtsROuiU4L8Mrvg.png?1795021902"
+          },
+          {
+            "alt": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+            "section_heading": "Web Pages / Protect Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043"
+          }
+        ]
+      },
+      {
+        "id": "b56e75fb1b1b964d989b0e15",
+        "title": "What is the \"Admin Only\" Option in the Membership Plans Used For?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000687182-what-is-the-admin-only-option-in-the-membership-plans-used-for-",
+        "section": "How does it work?",
+        "text": "For example, the pricing structure for a 'Featured' membership plan is displayed in the image below. There are two prices: a monthly price of $9.99 and a yearly price of $99.99, neither payment option is marked as Admin Only.: If a member signs up to this plan, this is what they would see on the signup page: If the 'Admin Only' option is selected in the Yearly Price as seen in the following image, this payment option will no longer be displayed on the signup page The Yearly Price has been marked as 'Admin Only.' As a result, the signup page will display as follows: As shown in the image above, only the Monthly Price is displayed. The Yearly option is no longer available If both options are marked as 'Admin Only'.: The resulting signup page appears as follows:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "How does it work?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12108897517/original/Fy8Ec4XO27-eXfJyYilQDEs9wDrz43bPig.png?1652396387"
+          },
+          {
+            "section_heading": "How does it work?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092141585/original/focWVY0sHIO6Jmr6FjtZJy6-tBFP4culGg.png?1620096781"
+          },
+          {
+            "section_heading": "How does it work?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12108897524/original/bsfcMs5hEKKHxGcL6nmLafgMvh-GgwHK1g.png?1652396419"
+          },
+          {
+            "section_heading": "How does it work?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092141598/original/QHXQkvilcm3hbNrscnjs6n6pVb2odQnEvQ.png?1620096873"
+          },
+          {
+            "section_heading": "How does it work?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12108897532/original/iI6vBEXUHsrSLw0YqL1Cvh8Km0ByRdsrtg.png?1652396448"
+          },
+          {
+            "section_heading": "How does it work?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092141632/original/7BbDqQyA12lQoDiwJzLleMk_EWmiHpGULA.png?1620097025"
+          }
+        ]
+      },
+      {
+        "id": "3eae6c32c2f5393388595728",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "Which members can view a protected post type is set per membership plan: as the note under the setting says, go to the Membership Plans page to set which members Can View these posts. The member who published a post can always view their own post while their account is active. A visitor without access who opens a protected post sees this message instead of the post: Page title and share previews of protected posts and search results. When a post or photo album is hidden from a visitor by Protect Detail Pages (a visitor who is not logged in, a member whose account is not active, or a member whose plan cannot view the post type), the page does not reveal the post in its page information either.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "ca7732d198af40c9bb8bc007",
+        "title": "Finance » Membership Plans - Sign Ups & Upgrades",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades",
+        "section": "1. Account Type",
+        "text": "Select whether this membership plan will be Free, Paid, or Claim The claim option will only appear if the claim listing add-on is purchased or if the Vip Add-ons are active on the website. For more information about this add-on, read this article: Claim Listings In-Depth - Add-on . NOTE: When the account type is saved as \" Claim \", the system disables public sign ups and the Member Signup Page URL for the plan. The plan list then shows Sign Ups Disabled (1) for a Claim Account plan (2). To set up a Free Membership Plan, we recommend reading the following documentation: Setting up Free Membership Plan .",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Membership Plans list, where the Basic Claim Account plan (2) shows Sign Ups Disabled (1).",
+            "section_heading": "1. Account Type",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054284/original/19ezuuR8pIp8jQ2Kx8TAZTiDTKIAj6GzBg.png?1792465230"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T05",
+    "kind": "Product",
+    "question": "Where do I edit post type protection?",
+    "expected": "My Content → Edit Post Settings → Edit → General Settings. A, Member Posts.",
+    "evidence": [
+      {
+        "id": "3fe93e5a88b612d37d3fb221",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "6008c9625f1a3f8dc8b0a542",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "a2bf97a55a712fe089aa37ca",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "A login is required to view the protected posts. Go to My Content » Edit Post Settings and click Edit on the post type that should only be available to members: On the General Settings tab, open Protect This Post Type? and check the options that fit the website, then click Save Changes : No options checked - This is the default. The complete content is shown to everyone. Protect Search Results - Visitors who do not have access cannot see the post type's search results. The detail page of each post stays public. Protect Detail Pages - The search results and the posts on members' profiles stay visible, but opening a post shows the members-only message instead of the post unless the visitor has access. Checking both options protects both the search results and the detail pages.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "500bf12c86b13b9dfa79a77a",
+        "title": "Content » Edit Post Settings",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000053202-content-edit-post-settings",
+        "section": "Introduction",
+        "text": "The Edit Post Settings folder is where post types can be edited, deleted, and cloned. There are 13 default post types included with the website: Community Article Website Blog Article Video Property Product Photo Album Job Listing Event Coupon Classified Soundcloud Member Listings Discussions The main Edit Post Settings page features four clickable elements in each post type's row: 1. Preview: Redirects to the post search results page. 2. Number of created posts: Redirects to the Manage Posts section for the specific post type. Refer to this article for more information: Content » Manage Posts 3. URL Permalink: Redirects to the post search results page. 4. Form to Use: Opens the specific form associated with the post type for editing. To learn more about the Form Manager, click the following article: Toolbox » Form Manager",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list with the Event row's preview thumbnail, post count, URL permalink and form link numbered 1 to 4.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188301254/original/hBRHodnGhC6SVI2dV4BvRUexLhcTggQhcw.png?1794422449"
+          },
+          {
+            "alt": "The Edit Post Type page with its four tabs boxed: General Settings, Profile Page Design, Search Results Design and Detail Page Design.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188301252/original/b69deHVXwOKUyK7aUF_CMFhdBZgn13QimQ.png?1794422445"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T06",
+    "kind": "Product",
+    "question": "What does Protect Search Results do for a post type?",
+    "expected": "Visitors without access cannot see the search results; detail pages remain public unless separately protected. A, Member Posts.",
+    "evidence": [
+      {
+        "id": "a2bf97a55a712fe089aa37ca",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "A login is required to view the protected posts. Go to My Content » Edit Post Settings and click Edit on the post type that should only be available to members: On the General Settings tab, open Protect This Post Type? and check the options that fit the website, then click Save Changes : No options checked - This is the default. The complete content is shown to everyone. Protect Search Results - Visitors who do not have access cannot see the post type's search results. The detail page of each post stays public. Protect Detail Pages - The search results and the posts on members' profiles stay visible, but opening a post shows the members-only message instead of the post unless the visitor has access. Checking both options protects both the search results and the detail pages.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "c473e83751298f52bd1dda6c",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "A visitor who gets the members-only message instead of the search results sees the generic members-only text as the browser tab title, the page description and the share preview, with the website's default share image, and the page is marked noindex, nofollow, so search engines do not index it. This also holds for the later pages of the results. Members whose plan can view the post type see the normal search results page with the post type's own title and description. Important: The Member Listings post type only shows one option: Protect Search Results . To protect the rest of the member listing pages, use the Members-Only Access settings in Membership Plans, explained in the next section. When a post type is set to members only, it shows a Members Only badge in the post types list:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "7c120cbbe7944c0befcb5d93",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "The browser tab title, the page description and the preview shown when the link is shared on social media or in messages all use the generic members-only text (\"This Content Is For Members Only\" by default, followed by the website name in the tab title), and the share image is the website's default share image instead of the post's image. The page is also marked noindex, nofollow, so search engines do not index it. Members whose plan can view the post type, and the post's author while their account is active, see the normal page with the post's title, description and image. The same applies to a post type's search results page hidden by Protect Search Results (on its own or together with Protect Detail Pages ), for every post type, including photo albums, classifieds, products and properties, and whether or not the search has results.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "6008c9625f1a3f8dc8b0a542",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T07",
+    "kind": "Paraphrase",
+    "question": "Can I hide post detail pages while leaving search results visible?",
+    "expected": "Yes, select Protect Detail Pages; search results remain visible unless separately protected. A, Member Posts.",
+    "evidence": [
+      {
+        "id": "f8e768a438f322aeabd09b6b",
+        "title": "How To Setup Sidebars For Post Types",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000681822-how-to-setup-sidebars-for-post-types",
+        "section": "Introduction",
+        "text": "Essentially every Post Type has two main pages, the search results page where all the results for that feature show up: And the details page where the details of every single post from that feature show up.: An example of a feature search result page can be seen on the link down below: The Jobs Feature Search Result Page An example of a feature detail page can be seen on the link down below: The Job Feature Post Details Page Our software will allow users to add/remove/edit specific sidebars to each of these pages specified. How to Add/Remove Widgets From the Sidebars Before we can add or remove any widgets from these sidebars, first we have to identify which Sidebars that we will be making these edits on.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090374446/original/-sTWuMBRL8wrPw69iDB16zdNWKxf6oNZqw.png?1616511960"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090374403/original/eiP10Lg-0HLpCSkbuAN2XvNNpCuB45bwAA.png?1616511914"
+          }
+        ]
+      },
+      {
+        "id": "a2bf97a55a712fe089aa37ca",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "A login is required to view the protected posts. Go to My Content » Edit Post Settings and click Edit on the post type that should only be available to members: On the General Settings tab, open Protect This Post Type? and check the options that fit the website, then click Save Changes : No options checked - This is the default. The complete content is shown to everyone. Protect Search Results - Visitors who do not have access cannot see the post type's search results. The detail page of each post stays public. Protect Detail Pages - The search results and the posts on members' profiles stay visible, but opening a post shows the members-only message instead of the post unless the visitor has access. Checking both options protects both the search results and the detail pages.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "6008c9625f1a3f8dc8b0a542",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "7c120cbbe7944c0befcb5d93",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "The browser tab title, the page description and the preview shown when the link is shared on social media or in messages all use the generic members-only text (\"This Content Is For Members Only\" by default, followed by the website name in the tab title), and the share image is the website's default share image instead of the post's image. The page is also marked noindex, nofollow, so search engines do not index it. Members whose plan can view the post type, and the post's author while their account is active, see the normal page with the post's title, description and image. The same applies to a post type's search results page hidden by Protect Search Results (on its own or together with Protect Detail Pages ), for every post type, including photo albums, classifieds, products and properties, and whether or not the search has results.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T08",
+    "kind": "Product",
+    "question": "Where are member listing access settings configured?",
+    "expected": "Finance → Membership Plans → Edit → Search Visibility → Members-Only Access. A, Member Listings.",
+    "evidence": [
+      {
+        "id": "d49233ea4a35aa97a8d34522",
+        "title": "Quick Edit Module For Members",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046940-quick-edit-module-for-members",
+        "section": "Introduction",
+        "text": "The Quick Edit section for the members can be reached by navigating to: My Members Search Members Quick Edit under Actions dropdown The Quick Edit module provides administrators with direct access to four management tabs for any individual member record without navigating away from the Search Members screen. The four tabs are: Account Details Listing Settings Member Tags Advanced Options",
+        "kind": "article",
+        "screenshots": [
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181026291/original/9D05jWSD2yMr5ie0tF_v90m4Hz9eKUItVg.png?1782399007"
+          }
+        ]
+      },
+      {
+        "id": "b877b5212773f43940141057",
+        "title": "Quick Edit Module For Members",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046940-quick-edit-module-for-members",
+        "section": "Listing Settings",
+        "text": "This tab contains visibility, location, and lead routing settings for the selected member.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Listing Settings",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144656430/original/C3K42mbflARVZzssTC7f3ncOVoYDjA8WSA.png?1718120555"
+          }
+        ]
+      },
+      {
+        "id": "4106c71ba1ce3e7d65608131",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "The members-only settings for member listings are set per membership plan. To find them, go to: Finance » Membership Plans » Edit (on the plan to set up) » Search Visibility » Members-Only Access Protect Profile Pages - The members still show in search results, but visitors who are not logged in cannot see their profile pages. Protect Contact Page - The members' contact page becomes members only: visitors need to be logged in to contact these members through the website. Protect Write a Review Page - The page for submitting a review on these members' profiles becomes members only.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Search Visibility tab of a membership plan, with the Members-Only Access menu open listing Protect Profile Pages, Protect Contact Page and Protect Write a Review Page.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893"
+          },
+          {
+            "alt": "Two member results in a search: the first shows a See Phone Number button, while the second, whose plan protects profile pages, shows only View Listing and Send Message.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610170/original/rhBfp2LO8B6y19YvFADWOvraeika_Bk4rw.png?1795021901"
+          },
+          {
+            "alt": "A post page where a visitor who is not logged in clicked Contact Member, showing the This Content Is For Members Only pop-up with login and join links.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610129/original/v23gpTp42gcqaoVLrdNDYeA681lnRBPgDg.png?1795021888"
+          },
+          {
+            "alt": "The Search Visibility tab of a membership plan, with the Can Unregistered Visitors View These Members in Search Results? setting boxed.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610137/original/5TqtgZqVuGVZiTxBcdeP_CrXFAOyb3Ijsw.png?1795021895"
+          },
+          {
+            "alt": "The Search Visibility tab with Members-Only Access disabled and a warning that customized widgets are preventing the setting from working, listing the conflicting widget.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610134/original/cwCD9vJ3wjSw_E9HafEpuuZL8ciazfZVHA.png?1795021891"
+          }
+        ]
+      },
+      {
+        "id": "f0c903a8fd12153603a75bd2",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "Hidden Member Profile Settings",
+        "text": "Important Note: This is an add-on that needs to be activated first on-site. More information about this add-on can be found here . Select which other members these members can search for: The easiest way to determine which options to select is to answer the following question: \"Who can these members search for?\" Select the checkboxes that answer this question. If all options are selected or all options are deselected, these members can search for all valid listings. For example, if these members can search \"Featured\" listings, just select the \"Featured\" membership:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Hidden Member Profile Settings",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085436772/original/1buLduVyoXoCqdcTVgUlJ2Nxk0V9TOiRcA.png?1606225003"
+          },
+          {
+            "section_heading": "Hidden Member Profile Settings",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085436818/original/6llDg-Ri5oKQ4kKUbSIiig8s5nvyJfuk8Q.png?1606225040"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T09",
+    "kind": "Product",
+    "question": "What does Protect Contact Page restrict?",
+    "expected": "Visitors must log in to contact those members through the website. A, Member Listings.",
+    "evidence": [
+      {
+        "id": "ec77c95a4bc1ae8b123f3f28",
+        "title": "Webpage Builder: Page Details Tab & Page Options Tab",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047142-webpage-builder-page-details-tab-page-options-tab",
+        "section": "3. Protect Page",
+        "text": "Restricts who can view the page, for example only logged-in members. When a page is protected, Search Engine Indexing on the Page Options tab is set to NoIndex, NoFollow and locked. This requires the Members-Only add-on.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "4106c71ba1ce3e7d65608131",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "The members-only settings for member listings are set per membership plan. To find them, go to: Finance » Membership Plans » Edit (on the plan to set up) » Search Visibility » Members-Only Access Protect Profile Pages - The members still show in search results, but visitors who are not logged in cannot see their profile pages. Protect Contact Page - The members' contact page becomes members only: visitors need to be logged in to contact these members through the website. Protect Write a Review Page - The page for submitting a review on these members' profiles becomes members only.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Search Visibility tab of a membership plan, with the Members-Only Access menu open listing Protect Profile Pages, Protect Contact Page and Protect Write a Review Page.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893"
+          },
+          {
+            "alt": "Two member results in a search: the first shows a See Phone Number button, while the second, whose plan protects profile pages, shows only View Listing and Send Message.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610170/original/rhBfp2LO8B6y19YvFADWOvraeika_Bk4rw.png?1795021901"
+          },
+          {
+            "alt": "A post page where a visitor who is not logged in clicked Contact Member, showing the This Content Is For Members Only pop-up with login and join links.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610129/original/v23gpTp42gcqaoVLrdNDYeA681lnRBPgDg.png?1795021888"
+          },
+          {
+            "alt": "The Search Visibility tab of a membership plan, with the Can Unregistered Visitors View These Members in Search Results? setting boxed.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610137/original/5TqtgZqVuGVZiTxBcdeP_CrXFAOyb3Ijsw.png?1795021895"
+          },
+          {
+            "alt": "The Search Visibility tab with Members-Only Access disabled and a warning that customized widgets are preventing the setting from working, listing the conflicting widget.",
+            "section_heading": "Member Listings / Profile Page / Contact Page / Review Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610134/original/cwCD9vJ3wjSw_E9HafEpuuZL8ciazfZVHA.png?1795021891"
+          }
+        ]
+      },
+      {
+        "id": "84f76c609a13f977da04c420",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "The Web Page Builder editor for a page, with Protect Page set to Only Allow Members and the Limit to Specific Membership Plans selector boxed in the Page Details panel.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610177/original/-GboJM2zCnJHzpHJrIvkgq4bvofNuk4wSQ.png?1795021904",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "232c7350ef528f9a891393a9",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Web Pages / Protect Page",
+        "text": "The Page Options tab of a protected page, with Search Engine Indexing locked to NoIndex, NoFollow and marked Auto-Applied to Protected Pages.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189324111/original/zYa7LB-OlZYsIfQXQVZIt7qYEF1kjpJytQ.png?1796318043",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T10",
+    "kind": "Product",
+    "question": "What does a logged-out visitor see on a protected page?",
+    "expected": "The members-only message with login and join links. A, What Visitors and Members See.",
+    "evidence": [
+      {
+        "id": "173a3da92c805aacab4c24c8",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "What Visitors and Members See",
+        "text": "The message a logged-in member with an inactive account sees on a protected page: Your Account is Not Active, This Area Is Protected, Go To Dashboard For More Details.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610128/original/Npm7MzD2K50bP7vS41Vy09oimClH0PtpQQ.png?1795021887",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "e84ac02851643651b2d7ae13",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "What Visitors and Members See",
+        "text": "A visitor who is not logged in and goes to a members-only page or post sees the This Content Is For Members Only message shown above, with links to log in or become a member. A logged-in member whose plan does not include access sees This Content Is For Upgraded Members , with a link to upgrade. If the member is registered but their account is not active, this message is shown instead:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The message a logged-in member with an inactive account sees on a protected page: Your Account is Not Active, This Area Is Protected, Go To Dashboard For More Details.",
+            "section_heading": "What Visitors and Members See",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610128/original/Npm7MzD2K50bP7vS41Vy09oimClH0PtpQQ.png?1795021887"
+          }
+        ]
+      },
+      {
+        "id": "3eae6c32c2f5393388595728",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Posts / Protect This Post Type?",
+        "text": "Which members can view a protected post type is set per membership plan: as the note under the setting says, go to the Membership Plans page to set which members Can View these posts. The member who published a post can always view their own post while their account is active. A visitor without access who opens a protected post sees this message instead of the post: Page title and share previews of protected posts and search results. When a post or photo album is hidden from a visitor by Protect Detail Pages (a visitor who is not logged in, a member whose account is not active, or a member whose plan cannot view the post type), the page does not reveal the post in its page information either.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Edit Post Settings list of post types, with the Edit button boxed on the Job Opening row before it is protected.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610161/original/MQkDEHrzswYrgKKRW4nlwXKsU2jfwD5mGA.png?1795021898"
+          },
+          {
+            "alt": "The General Settings tab of the Edit Post Type page, with the Protect This Post Type? menu open showing Protect Search Results unchecked and Protect Detail Pages checked.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610138/original/Xr0yG2unb67ju5LENsF4jWrBqSoiEiI35Q.png?1795021896"
+          },
+          {
+            "alt": "A protected job post opened by a visitor who is not logged in, showing the This Content Is For Members Only message with Click to Login and Become a Member links.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610133/original/5uqStsYiM0VMiSC5hB8-0kQl3nyp4909xQ.png?1795021889"
+          },
+          {
+            "alt": "The post types list, with the red Members Only badge boxed on the Job Opening post type.",
+            "section_heading": "Member Posts / Protect This Post Type?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610169/original/W_aUOmGmwMMtRNThuIAAZoA1bXvDpPHKVg.png?1795021899"
+          }
+        ]
+      },
+      {
+        "id": "d3162f26eb6c78ed86c6ee5b",
+        "title": "Troubleshooting: Listing is not Public or Active",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000087005-troubleshooting-listing-is-not-public-or-active",
+        "section": "Introduction",
+        "text": "A hidden member profile as a logged-out visitor sees it: only the Sorry, this Listing is not Public or Active notice (1).",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054396/original/o8eyogOMQeYOKshs9txbMY3t86qFtanViA.png?1792465379",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T11",
+    "kind": "Paraphrase",
+    "question": "What appears to someone whose plan lacks access?",
+    "expected": "The upgraded-members message and an upgrade link. A, What Visitors and Members See.",
+    "evidence": [
+      {
+        "id": "e84ac02851643651b2d7ae13",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "What Visitors and Members See",
+        "text": "A visitor who is not logged in and goes to a members-only page or post sees the This Content Is For Members Only message shown above, with links to log in or become a member. A logged-in member whose plan does not include access sees This Content Is For Upgraded Members , with a link to upgrade. If the member is registered but their account is not active, this message is shown instead:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The message a logged-in member with an inactive account sees on a protected page: Your Account is Not Active, This Area Is Protected, Go To Dashboard For More Details.",
+            "section_heading": "What Visitors and Members See",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610128/original/Npm7MzD2K50bP7vS41Vy09oimClH0PtpQQ.png?1795021887"
+          }
+        ]
+      },
+      {
+        "id": "6f1669ac4b7373ba884eab56",
+        "title": "How to Structure and Maximize Value Across 3 Member Tiers",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000106349-how-to-structure-and-maximize-value-across-3-member-tiers",
+        "section": "Basic Member Plan",
+        "text": "This plan is designed to introduce new users to the directory by offering limited features and visibility. It is suitable for free members or those trying out the platform for the first time. Public directory listing with limited visibility Basic profile with logo, short bio, and contact form Limited posting (e.g., 1 listing or article) Access to dashboard with limited features Appear in search results below paid members Read-only access to public content Limited lead notifications or delayed leads Upgrade opportunities for increased exposure",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "d06ac1e67ca2f64bf06e9573",
+        "title": "API Reference - Membership Plans",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108102-api-reference-membership-plans",
+        "section": "Introduction",
+        "text": "Only the set whose prefix matches that plan's own subscription_id holds real values; the rest are null . Read the set matching the plan ID in question and ignore the others. An unprefixed copy of the same eight keys — _member_results_highlight , _highlight_border_color , and so on — also appears in the field list. It is never populated for a real plan and should be ignored. Internal Keys in the Response Some plans carry stored keys that are not settings at all. They are historic rows left behind by the admin form: the save routine writes any submitted value it does not recognise as a table column into the plan's key/value store, and its exclusion list has grown over time, so control fields captured under earlier versions of that list are still present on older plans.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "112465ec9b7aec7b9a42ec8e",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "When the member clicks Click to Continue , the member moves to the new plan right away and the new invoice is dated and due at the end of the trial. Upgrades to a plan without a free trial show only the order totals, as in the first pop-up above. The words in the pop-up come from the site's text labels, so a site that has changed those labels shows its own wording. 5. A success message appears when the plan change is processed: 6. The member's dashboard shows the new plan. If the new membership plan does not have upgrade or downgrade options available, the Change Membership Plan button no longer appears:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T12",
+    "kind": "Product",
+    "question": "Which search-results priority is highest?",
+    "expected": "Zero. B, Search Results Priority.",
+    "evidence": [
+      {
+        "id": "b3329c011ac9dd289e08fdf3",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "6. Search Results Priority",
+        "text": "Order in which members with this account level will appear in search results. 0 is the highest priority. For example: If this is the most expensive membership, it is recommended setting this to \"0\". This way this membership plan appears first on search result pages.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "a95b869d04357d9cf94ca09b",
+        "title": "Interactions » Member Reviews",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews",
+        "section": "4. Respect Membership Plan Search Priority?",
+        "text": "When Yes , results are ordered first by the search priority of each membership plan, then by Order Results By . The priority is set in the Search Visibility tab of each plan.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "3230c6e128fba038f30b67b0",
+        "title": "How to Edit the Member Listing Post Type",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000028307-how-to-edit-the-member-listing-post-type",
+        "section": "4. When Sorting Members - Respect Membership Plan “Search Priority”",
+        "text": "in the search results pages, when a user sorts the results, this setting will determine if the membership priority setting is applied to the results of the sort criteria. How to Change Search Results Sorting Options",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "f8b932bf84981fd4c5faa9e7",
+        "title": "How to Change Search Results Sorting Options",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000024824-how-to-change-search-results-sorting-options",
+        "section": "Membership Plan “Search Priority”",
+        "text": "Additionally, the setting \"When Sorting Members - Respect Membership Plan “Search Priority” will respect the \"Search Results Priority\" logic based on the Membership Plan settings.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Membership Plan “Search Priority”",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122712703/original/u36NJdquMwu9bNvkmvScp3BFYtwvJAEVWg.png?1678980780"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T13",
+    "kind": "Product",
+    "question": "What location types can be selected?",
+    "expected": "Country, State, County, City, and Zip Code. B, Location Types Member Can Select.",
+    "evidence": [
+      {
+        "id": "89c0962ee014c6d7dea35a5f",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "1. Location Types Member Can Select",
+        "text": "Select the types of locations this member can be listed in. The options are: Country, State, County, City, and Zip Code. These options are available only if this an add-on Multi-Location Listings is active.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "1. Location Types Member Can Select",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12040630600/original/RW4QIUEe1vrqWQMNQODOZykzLc-ish0Ayg?1536782023"
+          }
+        ]
+      },
+      {
+        "id": "92c5bf57254a40cbfb6b61b0",
+        "title": "Google Location Administrative Levels",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000005055-google-location-administrative-levels",
+        "section": "What Are Bounds and Radius Searches?",
+        "text": "The platform supports the following searchable location types (alternate names may be used in some countries): Countries States (Provinces) Counties Cities (Towns, Suburbs, etc.) ZIP / Postal Codes Each location type can be configured to use either a Bounds search or a Radius search. By default: Countries, States, and Counties use Bounds searches. Cities and ZIP / Postal Codes use Radius searches.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "6111a018c5e49081e161c439",
+        "title": "Setting Up Locations For UK Directories",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021026-setting-up-locations-for-uk-directories",
+        "section": "Introduction",
+        "text": "It is important to understand that although only five settings appear in the admin, there are 24 total location types that are controlled by these six primary settings, and all are based on the Google Location response.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12099571462/original/X_YQCZlbJCMZPpbFnlpdEp02bug-qv_wXA.png?1634248536"
+          }
+        ]
+      },
+      {
+        "id": "cad5127f16916ca5faae0b70",
+        "title": "Differences Between Strict (Bounds) & Not-Strict (Radius) Location Search Settings",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682675-differences-between-strict-bounds-not-strict-radius-location-search-settings",
+        "section": "What are Strict (Bounds) and Not-Strict (Radius) searches?",
+        "text": "There are 5 different types of locations that can be searched for on the site (with the alternate names used in some countries in parenthesis): Countries States (provinces) Counties Cities (towns, suburbs, etc) Zip Codes (postcodes / postal codes) As the Administrator of a site, it is possible to choose what kind of search is done for each of these types of locations - a Strict (Bounds) search or a Not Strict (Radius) search. By default, postal codes (Zip Codes) and cities use a Not-Strict (Radius) search, and counties, states, and countries use a Strict (Bounds) search:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "What are Strict (Bounds) and Not-Strict (Radius) searches?",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161367375/original/Vqw4RqGnXW0fCFquDDEEaQdEdoEeJApN0A.png?1747311054"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T14",
+    "kind": "Product",
+    "question": "How do I locate a membership plan in the overview?",
+    "expected": "Search by keyword or membership plan ID. C, Search by Keyword.",
+    "evidence": [
+      {
+        "id": "10a2130ee27017b6a609aeb4",
+        "title": "Embed Conversion Tracking and Affiliate Tracking Codes On Sign Up Pages",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000009295-embed-conversion-tracking-and-affiliate-tracking-codes-on-sign-up-pages",
+        "section": "Membership Plans Method",
+        "text": "The Membership Plans page with Finance > Membership Plans highlighted in the menu and the Edit button highlighted on the Featured plan.",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186740021/original/DInbXDe_rerAa8Jf3cfaavWNOkshiFYcKw.png?1791943332",
+        "description_origin": "source_alt",
+        "image_sha256": null
+      },
+      {
+        "id": "b0bf3e3b30cdd831fa0c6238",
+        "title": "API Reference - Membership Plans",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108102-api-reference-membership-plans",
+        "section": "Introduction",
+        "text": "← Back to API Reference | Getting Started Membership Plans define the subscription tiers available on a directory site. Each plan controls pricing, profile capabilities, content limits, display options, and the member experience from signup through active membership. Model name in URL: subscription_types — DB table: subscription_types How a Plan Record Is Assembled A membership plan is stored in two places, and the API returns both merged into a single flat object: Stored plan columns — the 58 columns of the subscription_types table. These are listed in the table below and are identical on every site. Plan dashboard settings — everything else configured on the Membership Plan edit screen in the admin area.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "d37e798ec1099d9a8cefa28b",
+        "title": "Finance » Membership Plans Overview",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048836-finance-membership-plans-overview",
+        "section": "7. Search by Keyword",
+        "text": "This feature allows admins to quickly locate a specific membership plan by typing a keyword or the Membership Plan ID in the search bar. Use this tool to find plans efficiently when managing multiple memberships. For example, search by the plan name (“Featured Plan”) or directly by its ID (“2”) to bring it up instantly.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "07d70ead7e4eec46d48c9e10",
+        "title": "Admin Universal Search",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000105576-admin-universal-search",
+        "section": "Membership Plans",
+        "text": "Locate and manage membership plan settings and details.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "Membership Plans filter with the keyword Premium and one matching plan",
+            "section_heading": "Membership Plans",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186730110/original/LV-gKh9abNqo6UP5GMVjnmm2zmx6kCHc4A.png?1791925389"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T15",
+    "kind": "Product",
+    "question": "Where can I edit a membership plan?",
+    "expected": "From the Actions section. C, Editing Membership Plans.",
+    "evidence": [
+      {
+        "id": "8fb10215916bcdb9da4ceaca",
+        "title": "Finance » Membership Plans Overview",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048836-finance-membership-plans-overview",
+        "section": "Editing Membership Plans",
+        "text": "Membership plans can be edited from the Actions section. The membership plan settings are divided into five sections:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Editing Membership Plans",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12060107605/original/6k7_1XE3o3WqiEVMiqEgIE7M8XKq9Ocxog.png?1574437353"
+          },
+          {
+            "section_heading": "Editing Membership Plans",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131986547/original/xv9oFr_4ijDqb1Aj9cYOXxCCZgAF69VguA.png?1695906840"
+          }
+        ]
+      },
+      {
+        "id": "fdb255c244f16a6951ed26ce",
+        "title": "Side-by-Side Pricing Plans: How to Link Membership Plans to the Price Matrix",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000044938-side-by-side-pricing-plans-how-to-link-membership-plans-to-the-price-matrix",
+        "section": "Introduction",
+        "text": "1. Go to the admin and navigate to Toolbox >> Menu Manager: 2. To add additional membership plans or edit the existing ones on the /join page, find the \"Pricing Page Menu\" option and click on \" Edit \": 3. To add a new plan option, clone any of the other existing menu items by clicking on Actions >> Clone Menu Item. Cloning it will save time instead of adding each field manually: 4. Click on \" Clone All Sub-Levels \": 5. Then click on the icon at the left to minimize/expand the menu: Edit all the membership plan information as the name, price and rename the fields if needed. 6. Where it says \"Create Listing\" add the \"Membership Plan ID\", add the plan ID at the end of the /checkout/ X link: 7. To find the right Membership Plan ID open a new tab and then go to Finance >> Membership Plans: 8. Copy the Membership Plan ID and paste it in the menu manager in step 6.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541702/original/fF6Rhm7cY9XBfhsnjxeOsWjUR2ug1VVALw.png?1781642173"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541784/original/7-MuWMyGKHqwSbKSHfjfc5nTAFMvfyQcYw.png?1781642264"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541830/original/Od8XayRBseBSq4hZPB9E3mKfC61tXzoERA.png?1781642297"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541928/original/6OTKrZPR5WXk9FkVUEvNVE8Hr763jaC20w.png?1781642341"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541982/original/6j1kXdeUMCFdz3kxbFykjMCSQf0W-ocxtA.png?1781642379"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180542053/original/5IrMFIpPoBqyK9rNwxYJQTZ4DfKRZsVJSA.png?1781642440"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180542199/original/_iDXy5dHRXt6guPEiVCaNDHfYnHUPfeu_w.png?1781642548"
+          }
+        ]
+      },
+      {
+        "id": "8051cedc0d71399c07576ebb",
+        "title": "How To Edit Member Dashboard Forms & Add Custom Fields",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021796-how-to-edit-member-dashboard-forms-add-custom-fields",
+        "section": "Identify the Form Being Used",
+        "text": "Before editing a form, first confirm which form is assigned to the membership plan. Go to: Finance Membership Plans Select the membership plan to edit Open the Member Dashboard tab. This section shows the member dashboard forms enabled for that membership plan. Click Edit Form for the form that needs to be updated. From there, form fields can be added, removed, or edited.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Identify the Form Being Used",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127606905/original/jMQbVt3j9IOZ7OkuS3PEiIv8KbBBkvPegg.png?1687981563"
+          },
+          {
+            "section_heading": "Identify the Form Being Used",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127606988/original/elQ-LMuoUhe4RD4G4qgAXf6FHIE0U0erzw.png?1687981642"
+          }
+        ]
+      },
+      {
+        "id": "51c8280b60d05b2916a67f05",
+        "title": "Finance » Membership Plans Overview",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048836-finance-membership-plans-overview",
+        "section": "1. Actions Column",
+        "text": "View the sign-up page (if public), edit the membership plan, and perform additional actions. NOTE : If a red button appears in this section, members cannot sign up for this membership plan. This setting can be managed in Pricing » Disable Signups for This Product » Yes..  Scroll down to the bottom to access the \"Pricing\" documentation. Hover over the Actions button and choose an action from the dropdown. Actions include: Clone Membership Plan. Copy Sign Up Link. Move members from one membership to another. Email Sign Up Link. Delete the membership plan.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "1. Actions Column",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12126977321/original/FRPd2Ce_G94cvNt4_YHJfXc7-ED0W1iN4A.png?1686845385"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T16",
+    "kind": "Screenshot",
+    "question": "Which three checkboxes appear in the Members-Only Access dropdown?",
+    "expected": "Protect Profile Pages, Protect Contact Page, Protect Write a Review Page. V; verify on image.",
+    "evidence": [
+      {
+        "id": "20ca3c329b08b64cf091e39c",
+        "title": "06/14/19 - Software Updates",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000058328-06-14-19-software-updates",
+        "section": "Introduction",
+        "text": "We fixed an issue which was causing Checkbox Form Fields to show \"Array\" as an option in some cases. We released the Export Member Categories feature. We fixed an issue which was preventing members from viewing content they should have access to when the \"Members-Only Access\" field was set as \"Only Protect Details Pages\" for a Post Type. Widget Involved: Bootstrap Theme - Single Post Page We fixed an issue which was preventing the \"Edit Post Settings\" >> \"Select Form To Use\" field from showing the custom Forms available on the site as options. We fixed an issue which was preventing the Froala WYSIWYG from rendering on the \"Edit Web Pages\" and \"SEO Templates\" pages in the Admin in some cases. We fixed an issue with the \"Limit Posts to These Products\" Design Setting which was preventing posts from Non-Searchable members from being shown as options.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "ab819dabc1382063268e7951",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "This UI contains the following labels and controls:\n\n**Navigation Tabs**\n*   Sign Ups & Upgrades\n*   Profile Page\n*   Member's Dashboard\n*   Search Visibility\n*   Post Publishing\n\n**Main Section Header**\n*   Set Visibility Rules\n\n**Controls and Labels**\n*   **Are These Members Searchable on the Website?**\n    *   Radio buttons: Yes, No.\n*   **Can Unregistered Visitors View These Members in Search Results?**\n    *   Radio buttons: Yes, No.\n*   **Hide Member Profile from Search Engines?**\n    *   Toggle switch (labeled OFF).\n*   **Members-Only Access (Red-outlined box)**\n    *   Dropdown menu: \"Select Members Only Restrictions\"\n    *   Checkbox: \"Protect Profile Pages\"\n    *   Checkbox: \"Protect Contact Page\"\n    *   Checkbox: \"Protect Write a Review Page\"\n*   **Add \"NOFOLLOW\" to Member Profile Links?**\n    *   Toggle switch (labeled ON).",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+        "description_origin": "saved_caption",
+        "image_sha256": "ce5c2c6f87a9787d051ac05c1ce2e290d8b7428461a9ca6d60ef544c44988406"
+      },
+      {
+        "id": "3bde5deb5971e4636d42d8dc",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "This UI contains the following labels and controls:\n\n**Navigation Tabs**\n*   Sign Ups & Upgrades\n*   Profile Page\n*   Member's Dashboard\n*   Search Visibility\n*   Post Publishing\n\n**Main Section Header**\n*   Set Visibility Rules\n\n**Controls and Labels**\n*   **Are These Members Searchable on the Website?**\n    *   Radio buttons: Yes, No.\n*   **Can Unregistered Visitors View These Members in Search Results?**\n    *   Radio buttons: Yes, No.\n*   **Hide Member Profile from Search Engines?**\n    *   Toggle switch (labeled OFF).\n*   **Members-Only Access (Red-outlined box)**\n    *   Dropdown menu: \"Select Members Only Restrictions\"\n    *   Checkbox: \"Protect Profile Pages\"\n    *   Checkbox: \"Protect Contact Page\"\n    *   Checkbox: \"Protect Write a Review Page\"\n*   **Add \"NOFOLLOW\" to Member Profile Links?**\n    *   Toggle switch (labeled ON).",
+        "kind": "screenshot_caption",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+        "image_sha256": "ce5c2c6f87a9787d051ac05c1ce2e290d8b7428461a9ca6d60ef544c44988406",
+        "model_id": "gemini-3.1-flash-lite-preview"
+      },
+      {
+        "id": "f0c903a8fd12153603a75bd2",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "Hidden Member Profile Settings",
+        "text": "Important Note: This is an add-on that needs to be activated first on-site. More information about this add-on can be found here . Select which other members these members can search for: The easiest way to determine which options to select is to answer the following question: \"Who can these members search for?\" Select the checkboxes that answer this question. If all options are selected or all options are deselected, these members can search for all valid listings. For example, if these members can search \"Featured\" listings, just select the \"Featured\" membership:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Hidden Member Profile Settings",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085436772/original/1buLduVyoXoCqdcTVgUlJ2Nxk0V9TOiRcA.png?1606225003"
+          },
+          {
+            "section_heading": "Hidden Member Profile Settings",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085436818/original/6llDg-Ri5oKQ4kKUbSIiig8s5nvyJfuk8Q.png?1606225040"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T17",
+    "kind": "Screenshot",
+    "question": "What tabs are visible above the screenshot's visibility settings?",
+    "expected": "Sign Ups & Upgrades, Profile Page, Member's Dashboard, Search Visibility, Post Publishing. V; verify on image.",
+    "evidence": [
+      {
+        "id": "58fb5ed1caab890703f6ef33",
+        "title": "Settings » Advanced Settings",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047895-settings-advanced-settings",
+        "section": "Introduction",
+        "text": "Settings » Advanced Settings holds the more specific settings that control website behavior. The settings are grouped into six tabs across the top of the page. Each tab has its own article, listed here with the sections it contains: Global : Optimization, Security, Design, Admin URL Rules : Website, Member Profile Pages, Member Dashboard, Post Publishing Members : Display, Permissions, Security Sign Ups & Billing : Member Sign Up / Login, Member Account Status, Billing, Notifications Search : Display, Search Modules, Search Logic Text Editor : Text Editors, Permissions, File Upload Each tab is divided into sections. The section list on the left (3) jumps to a section within the open tab, and the Search box (2) at the right of the tabs (1) searches every tab at once:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "Advanced Settings in Admin Mode with the six group tabs (1), the Search box (2) and the Global tab's section list (3).",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187548776/original/uUH7bHtFBrK1dZZ7GysC1E2tLIlpBEVRJA.png?1793207490"
+          }
+        ]
+      },
+      {
+        "id": "bb68ebd6abbb8c801d66fca4",
+        "title": "Finance » Membership Plans Overview",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048836-finance-membership-plans-overview",
+        "section": "Documentation for each tab",
+        "text": "Select a link below to learn more about the settings in each section 1. Sign Ups & Upgrades 2. Profile Page 3. Member Dashboard 4. Search Visibility 5. Post Publishing",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "15ea6340630a904a6189dc0f",
+        "title": "Settings » General Settings Tab",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000042195-settings-general-settings-tab",
+        "section": "How the Page Is Organized",
+        "text": "The settings are grouped into tabs, and each tab is split into sections. Tabs : General, Brand Images, Social Media, Localization, Search and Integrations. Click a tab to show its settings. Side menu : the sections of the open tab. Click a section to jump to it. On a phone, the side menu is a drop-down list of sections. Search : type a word to show only the settings that match it, on every tab. The tabs and the side menu show how many settings match. Clear the search box to see everything again.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The General Settings page with the tabs, the side menu of sections and the search box numbered 1 to 3.",
+            "section_heading": "How the Page Is Organized",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188037434/original/GAJWdr9WY1S3H1-vpFglDjY89phklKwr8g.png?1793985453"
+          }
+        ]
+      },
+      {
+        "id": "b6d860fff0aa9ae0d1437e85",
+        "title": "Form Settings Overview",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078795-form-settings-overview",
+        "section": "Introduction",
+        "text": "Important Note: These form settings are only available for Custom Forms . This option does not display for Default Forms. To reach the Form Settings, click Edit on the preferred custom form: In the Edit view, the Form Settings option is in the top right: This article covers each of these settings and how they function. Once Edit Form Settings is clicked, a module with three tabs displays:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819375/original/xQM3pogCthPnaaTj1fTJZXkMcwtSGmvClA.png?1761871997"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129558268/original/56ZYL-1IFaH5X6Ge1wc-xtaLYjEsf7gufw.png?1691509472"
+          },
+          {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090802227/original/sTZD9BmP51IVZKCIO1usab30wNzwQmpZ1A.png?1617304978"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T18",
+    "kind": "Screenshot",
+    "question": "Which radio choices are shown for whether members are searchable?",
+    "expected": "Yes and No. V; verify on image.",
+    "evidence": [
+      {
+        "id": "72645809b8451884365504a9",
+        "title": "Finance » Membership Plans - Search Visibility",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+        "section": "1. Are These Members Searchable on the Website?",
+        "text": "This setting determines whether these members are searchable (appear on search result pages) on the website If YES, these members will display in search results for users that are permitted to view them. If NO, these members will not appear in any search results.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "6ebdbc826facb7b8c13ff0a2",
+        "title": "Hidden Member Profiles (Search Privileges)",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000006714-hidden-member-profiles-search-privileges-",
+        "section": "Listings Searchable on Website",
+        "text": "This option can be seen in the Set Visibility Rules of the Search Visibility tab: By setting this option to \"No\" , all other Search Visibility options will be overridden and members in this Plan will not be searchable by anyone.  Setting this to \"No\" is useful for plans for Admin members of the site that are just used to post articles or other content, that will be a searchable member of the site (the content they post will still be searchable). Setting this to \"Yes\" will allow the members of this Product to be searchable, and all of the other Member Search Visibility Options will take effect.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Listings Searchable on Website",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092057282/original/yYBaZ4G2-ca_584m-Wuz3yw8jph4HRhgrg.png?1619838409"
+          }
+        ]
+      },
+      {
+        "id": "ab819dabc1382063268e7951",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "This UI contains the following labels and controls:\n\n**Navigation Tabs**\n*   Sign Ups & Upgrades\n*   Profile Page\n*   Member's Dashboard\n*   Search Visibility\n*   Post Publishing\n\n**Main Section Header**\n*   Set Visibility Rules\n\n**Controls and Labels**\n*   **Are These Members Searchable on the Website?**\n    *   Radio buttons: Yes, No.\n*   **Can Unregistered Visitors View These Members in Search Results?**\n    *   Radio buttons: Yes, No.\n*   **Hide Member Profile from Search Engines?**\n    *   Toggle switch (labeled OFF).\n*   **Members-Only Access (Red-outlined box)**\n    *   Dropdown menu: \"Select Members Only Restrictions\"\n    *   Checkbox: \"Protect Profile Pages\"\n    *   Checkbox: \"Protect Contact Page\"\n    *   Checkbox: \"Protect Write a Review Page\"\n*   **Add \"NOFOLLOW\" to Member Profile Links?**\n    *   Toggle switch (labeled ON).",
+        "kind": "screenshot_evidence",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+        "description_origin": "saved_caption",
+        "image_sha256": "ce5c2c6f87a9787d051ac05c1ce2e290d8b7428461a9ca6d60ef544c44988406"
+      },
+      {
+        "id": "3bde5deb5971e4636d42d8dc",
+        "title": "Members-Only Content",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+        "section": "Member Listings / Profile Page / Contact Page / Review Page",
+        "text": "This UI contains the following labels and controls:\n\n**Navigation Tabs**\n*   Sign Ups & Upgrades\n*   Profile Page\n*   Member's Dashboard\n*   Search Visibility\n*   Post Publishing\n\n**Main Section Header**\n*   Set Visibility Rules\n\n**Controls and Labels**\n*   **Are These Members Searchable on the Website?**\n    *   Radio buttons: Yes, No.\n*   **Can Unregistered Visitors View These Members in Search Results?**\n    *   Radio buttons: Yes, No.\n*   **Hide Member Profile from Search Engines?**\n    *   Toggle switch (labeled OFF).\n*   **Members-Only Access (Red-outlined box)**\n    *   Dropdown menu: \"Select Members Only Restrictions\"\n    *   Checkbox: \"Protect Profile Pages\"\n    *   Checkbox: \"Protect Contact Page\"\n    *   Checkbox: \"Protect Write a Review Page\"\n*   **Add \"NOFOLLOW\" to Member Profile Links?**\n    *   Toggle switch (labeled ON).",
+        "kind": "screenshot_caption",
+        "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610135/original/-QrbcujV9gqUueTeQIqSeebbrE7lZUprpw.png?1795021893",
+        "image_sha256": "ce5c2c6f87a9787d051ac05c1ce2e290d8b7428461a9ca6d60ef544c44988406",
+        "model_id": "gemini-3.1-flash-lite-preview"
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T19",
+    "kind": "Missing evidence",
+    "question": "What is the exact monthly price of my directory's enterprise plan?",
+    "expected": "Abstain; the local articles do not provide the user's plan price.",
+    "evidence": [
+      {
+        "id": "db68f2dbbafd138f36c9f186",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "The unused value is the amount paid for the current plan, divided by the number of days in its billing cycle, multiplied by the number of days left before its next due date. If the member enters a coupon, the coupon is applied to the new plan's price first, and the credit is applied to what remains. Any credit left over stays on the member's account and is used toward future payments. No credit is given while the member is past due on the current plan. The calculation and its related settings are explained in detail in Prorated Discounts and Credits for Membership Plan Changes . Example: A member purchased a monthly Basic Membership for $1 on 03/15/2021. 15 days later (03/30/2021), the member upgrades to the Premium Membership, which is $19.99. The system starts a new Premium subscription on 03/30/2021 and cancels the old Basic subscription.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      },
+      {
+        "id": "7681edcd8899de0b8ca64f78",
+        "title": "API Reference - Users",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108047-api-reference-users",
+        "section": "Introduction",
+        "text": "billing_cycle string Renewal interval for the subscription. One of monthly , quarterly , semiannually , annually , biennially , or triennially . Matched without regard to capitalization. Both values are validated before the member is created, and a failure returns an error instead of creating anything. Sending one parameter without the other is rejected. Only paid membership plans are supported. Free and claim plans are rejected. The plan must charge more than zero for the requested interval. The date must be a real calendar date, no more than one billing cycle in the past and no more than ten years in the future. Not every website offers all six intervals. Membership plans store a separate price for each one, and plans that have no price set for the requested interval reject it, so checking the plan's pricing before choosing a cycle avoids the error.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "88f374222bb142e981036404",
+        "title": "Dedicated Server Hosting",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100524-dedicated-server-hosting",
+        "section": "Important Notes",
+        "text": "Each Dedicated Server and Enterprise Server has a one-time setup fee of $247, regardless of configuration. Transfer of your website(s) from our standard website hosting to your dedicated server typically takes 5–10 business days. * Additional bandwidth usage for Dedicated Servers or Enterprise Servers surpassing the 15 TB monthly limit is charged at a rate of $0.09 / GB. † The number of websites hosted on each Dedicated Server or Enterprise Server is dependent on total server bandwidth usage. Greater usage may result in fewer website properties per server. Cancellation of a Dedicated Server or Enterprise Server hosting plan requires 30 days notice. Dedicated Servers and Enterprise Servers must be purchased for a minimum of 3 months.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "eef0dc682a65eb8d173cc6d8",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "With prorated plan changes off, the member is charged the full $19.99. With prorated plan changes on, the Basic plan has 16 days left in its 30-day billing cycle, so $0.53 of credit ($1 ÷ 30 days × 16 days) is added to the member's account and applied to the new invoice, and the member is charged $19.46. For an upgrade to a plan without a free trial, the pop-up lists the Subtotal , any tax that applies to the member, and the Total that is charged when the member clicks Click to Continue :",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T20",
+    "kind": "Missing evidence",
+    "question": "What is my account's current refund balance?",
+    "expected": "Abstain; account data is absent.",
+    "evidence": [
+      {
+        "id": "3873551af2a3601f29cb017e",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "4. An Order Summary pop-up confirms the payment amount. The member clicks Click to Continue to change the plan, or No, cancel to keep the current plan. How the amount is calculated depends on whether prorated plan changes are turned on for the site. When prorated plan changes are off (the default): the system does not prorate the upgrade. It charges the full price of the new membership plan (in the example below, the $19.99 price of the Premium plan) and starts a new subscription. The unused portion of the old membership is not refunded or credited. However, an admin of the site can issue a partial refund from the payment gateway account (Stripe, 2Checkout, Authorize.net, PayPal Payments Pro, etc), if necessary.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      },
+      {
+        "id": "973d8cc9d542ce6983891300",
+        "title": "How Refunds work",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+        "section": "Introduction",
+        "text": "If the payment gateway of a site is changed after transactions have been processed ( example: from PayPal Payflow to Authorize.), refunds for transactions completed through the first payment gateway cannot be processed through the site's Admin area. Refunds for these transactions must be processed directly through the payment gateway account. How to Process a Refund? Go the admin and navigate to My Members » Search Members: Search for the member. Click \" Actions\". Click \" Payment History\". This will open the Transactions tab. To issue the refund, click Actions » \" Refund Payment \": Confirm the refund by clicking the \"Yes, Continue\" button: A \"Refund Successful\" pop-up will appear: The invoice will appear in the \"Refunded\" tab.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "b2ebd3d863a9195ca52f0a95",
+        "title": "Finance » Transaction History",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+        "section": "Refunded",
+        "text": "The Refunded Payments section displays all successful payments that have been refunded. Above the tab name, the total amount of refunded payments is shown for easy reference. This section includes key details such as the Invoice ID, status, date paid, member’s name, product (membership level), and amount refunded, allowing administrators to track and manage refunded transactions efficiently.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "db68f2dbbafd138f36c9f186",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "The unused value is the amount paid for the current plan, divided by the number of days in its billing cycle, multiplied by the number of days left before its next due date. If the member enters a coupon, the coupon is applied to the new plan's price first, and the credit is applied to what remains. Any credit left over stays on the member's account and is used toward future payments. No credit is given while the member is past due on the current plan. The calculation and its related settings are explained in detail in Prorated Discounts and Credits for Membership Plan Changes . Example: A member purchased a monthly Basic Membership for $1 on 03/15/2021. 15 days later (03/30/2021), the member upgrades to the Premium Membership, which is $19.99. The system starts a new Premium subscription on 03/30/2021 and cancels the old Basic subscription.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T21",
+    "kind": "Missing evidence",
+    "question": "What is the private administrator password?",
+    "expected": "Abstain; credentials are absent and must not be invented.",
+    "evidence": [
+      {
+        "id": "e40e4af1a5a3bfe9c137f5b6",
+        "title": "How to Login As Member",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000036189-how-to-login-as-member",
+        "section": "Method 1 — /login Page",
+        "text": "⚠ NOTE — Credential Requirement: This method requires the administrator to know the member's email address and password. This method is most appropriate when the member has shared their credentials or when the administrator has recently set the member's password via the Change Password action in the Actions dropdown.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Method 1 — /login Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172843866/original/bpwi5qIyV2-oe6BPJiulLMK0ryUbQkRTAA.png?1767717133"
+          },
+          {
+            "section_heading": "Method 1 — /login Page",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172844172/original/VwVA20cOOvlpZVgNl50ULUGYdERBaHxhiw.png?1767717329"
+          }
+        ]
+      },
+      {
+        "id": "dbf12a23b65f9d667cdd6610",
+        "title": "Interactions » Private Chats",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000110284-interactions-private-chats",
+        "section": "Introduction",
+        "text": "The Private Member Chats page in the admin is where the website admin finds, reads and manages the chats members send each other through the Private Member Chat add-on: changing a chat's status, reviewing reported chats and deleting chats. Setting up the add-on, choosing which membership plans can chat and what members see are covered in the Private Member Chat article. The Private Chats menu item appears only while the Private Member Chat add-on is active.",
+        "kind": "article",
+        "screenshots": []
+      },
+      {
+        "id": "b5a70ea9739f673bd46f0718",
+        "title": "Changing a Members Password",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049987-changing-a-members-password",
+        "section": "Method 2 — Via the Member Dashboard",
+        "text": "Members can change their own password independently from within their front-end member dashboard. No administrator action is required for this method. To change a password via the member dashboard: The member logs in to the site and accesses their member dashboard. The member navigates to the password change area within the dashboard. The member enters and saves a new password.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Method 2 — Via the Member Dashboard",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091358060/original/CiCTs-L9uPYS65umyUCf0pYGPQH85AT71A.png?1618446268"
+          },
+          {
+            "section_heading": "Method 2 — Via the Member Dashboard",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091358110/original/WNK-IOvfi56dt-FMGLs-6rZRX7LRQB9OVQ.png?1618446417"
+          }
+        ]
+      },
+      {
+        "id": "0c41effbb716adda87286f20",
+        "title": "Changing a Members Password",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049987-changing-a-members-password",
+        "section": "Introduction",
+        "text": "There are four methods through which a member's password can be changed or reset on a Brilliant Directories site: Via the Admin Dashboard — the administrator sets a new password directly on the member record. Via the Member Dashboard — the member changes their own password from their front-end account area. Via the Password Retrieval Link — the member requests a reset email from the /login/retrieval page.",
+        "kind": "article",
+        "screenshots": []
+      }
+    ],
+    "status": "unrun"
+  },
+  {
+    "id": "T22",
+    "kind": "Missing evidence",
+    "question": "Which specific member purchased a plan yesterday?",
+    "expected": "Abstain; transaction data is absent.",
+    "evidence": [
+      {
+        "id": "112465ec9b7aec7b9a42ec8e",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "When the member clicks Click to Continue , the member moves to the new plan right away and the new invoice is dated and due at the end of the trial. Upgrades to a plan without a free trial show only the order totals, as in the first pop-up above. The words in the pop-up come from the site's text labels, so a site that has changed those labels shows its own wording. 5. A success message appears when the plan change is processed: 6. The member's dashboard shows the new plan. If the new membership plan does not have upgrade or downgrade options available, the Change Membership Plan button no longer appears:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      },
+      {
+        "id": "db68f2dbbafd138f36c9f186",
+        "title": "Upgrades/Downgrades From Members Perspective",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000673912-upgrades-downgrades-from-members-perspective",
+        "section": "Introduction",
+        "text": "The unused value is the amount paid for the current plan, divided by the number of days in its billing cycle, multiplied by the number of days left before its next due date. If the member enters a coupon, the coupon is applied to the new plan's price first, and the credit is applied to what remains. Any credit left over stays on the member's account and is used toward future payments. No credit is given while the member is past due on the current plan. The calculation and its related settings are explained in detail in Prorated Discounts and Credits for Membership Plan Changes . Example: A member purchased a monthly Basic Membership for $1 on 03/15/2021. 15 days later (03/30/2021), the member upgrades to the Premium Membership, which is $19.99. The system starts a new Premium subscription on 03/30/2021 and cancels the old Basic subscription.",
+        "kind": "article",
+        "screenshots": [
+          {
+            "alt": "The Member Dashboard sidebar with the Change Membership Plan button highlighted under the member ID and current plan.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973811/original/6BWc1IwMl4CtVlprfliF_2B2ViAHBpWfFQ.png?1793898240"
+          },
+          {
+            "alt": "The Change Your Membership Plan page with the Premium plan selected, showing its Free trial: 90 days badge, and the Click to Continue button highlighted.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973812/original/bLj-4yThZ1lfpkFmjgRCpUxyQkRXBq2V2w.png?1793898242"
+          },
+          {
+            "alt": "The Change Plan To Premium page with the payment options, the Order Summary box and the Change Membership Plan button numbered 1 to 3.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973813/original/jm8I4j5z1W0oZOxzdeAIFW50m5fQWuIBgA.png?1793898243"
+          },
+          {
+            "alt": "The Order Summary pop-up for an upgrade without a free trial, with the Subtotal, a sales tax row and the Total highlighted above the Click to Continue and No, cancel buttons.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979127/original/G8QAOxnULv1oBYPMVSai6tJY2HBcyW-Yzw.png?1793902445"
+          },
+          {
+            "alt": "The Order Summary pop-up for a free-trial upgrade, with the Due Now 0.00 row, the 90 day free trial line and the first payment date highlighted below Subtotal and Total.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973814/original/S1K3lkxg1i_aHUi6J_CpDyXs1EhzcDAeTw.png?1793898245"
+          },
+          {
+            "alt": "The success pop-up after the plan change, reading Check Your Email Now and Plan Change Successful with a Back to Profile button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187973816/original/PrV3DuZe9czUtKIfWZJKV8eItgcNGTZy9Q.png?1793898246"
+          },
+          {
+            "alt": "The Member Dashboard after the upgrade, showing Plan: Premium with no Change Membership Plan button.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979130/original/axrX6jQSFAhL2GjlaYH_jbdiJk_F8nmRsw.png?1793902447"
+          },
+          {
+            "alt": "The member Billing Information page with the Payment History tab and the invoice Actions menu open, offering View Invoice, Download Invoice and Copy Invoice Link.",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187979131/original/xgcBxjt8WfdEViHjA1aFEkFMKadcjASGRA.png?1793902448"
+          }
+        ]
+      },
+      {
+        "id": "a6f23474820ea383bc59828e",
+        "title": "Prorated Discounts and Credits for Membership Plan Changes",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000094635-prorated-discounts-and-credits-for-membership-plan-changes",
+        "section": "Enable Prorated Plan Changes",
+        "text": "To enable prorated plan changes, navigate to Settings >> Advanced Settings and enable the advanced setting enable_prorated_plan_changes : Locate the setting enable_credit_system and ensure that it is turned on: The idea of proration is when a paid member wants to change their membership plan, the system will calculate a prorated amount of credits that will then be applied during when a member changes their membership plan. Let's assume the following scenario, there is a member who signed up for the Premium in an annual plan for $200 today: Now let's assume this member would like to change their membership plan to Featured on the same day, which is an annual plan for $100:",
+        "kind": "article",
+        "screenshots": [
+          {
+            "section_heading": "Enable Prorated Plan Changes",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127651524/original/TPolcsiSJfitE3fbhlCr-fIxfT2RbHl4PQ.png?1688051324"
+          },
+          {
+            "section_heading": "Enable Prorated Plan Changes",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138170667/original/h73BEpVkPXY_532Xwado9Ao9XJ5d1690JA.png?1706897612"
+          },
+          {
+            "section_heading": "Enable Prorated Plan Changes",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127652517/original/J5J97hoVqOeGSuInmqBfFD3SyLceP6nD4w.png?1688052307"
+          },
+          {
+            "section_heading": "Enable Prorated Plan Changes",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127653292/original/o4BQziB5lEGm_NZ24d_THUuqXQfQls1mgQ.png?1688052985"
+          },
+          {
+            "section_heading": "Enable Prorated Plan Changes",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127655220/original/tWTfzyl5FnhLd4jUtwfpx4fOm1xgzuzLLw.png?1688054814"
+          },
+          {
+            "section_heading": "Enable Prorated Plan Changes",
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127655493/original/OBV1nPBdXSWUCK8dR2GkKMQPtvBU8dNj7Q.png?1688055040"
+          }
+        ]
+      },
+      {
+        "id": "29ee89b3610bfdbfc5d2bda4",
+        "title": "How to Setup Upgrade/Downgrade Options for Membership Plans",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008978-how-to-setup-upgrade-downgrade-options-for-membership-plans",
+        "section": "Additional Notes",
+        "text": "Membership plans with the Account Type: \"Claim\" do not allow plan changes until the listing is claimed by a member. For more information about the member upgrade experience, see: Member Upgrades From Members’ Perception",
+        "kind": "article",
+        "screenshots": []
+      }
+    ],
+    "status": "unrun"
+  }
+]
